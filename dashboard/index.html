@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AgroDigest Control</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1><img src="/icon.svg" alt="" width="24" height="24"> AgroDigest Control</h1>
+    <p><span id="plant-time">Waiting for the plant</span> <span class="quiet" id="mode"></span></p>
+    <ul class="links" id="connections" aria-live="polite" aria-label="Lost connections"></ul>
+    <nav class="sites" aria-label="Digesters">
+      <a href="/" id="to-real">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V10a7 7 0 0 1 14 0v11M3 21h18M9 21v-5h6v5"/></svg>
+        Real digester
+      </a>
+      <a href="/simulated/" id="to-simulated">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7.5 15h9"/></svg>
+        Simulated digester
+      </a>
+    </nav>
+  </header>
+
+  <div class="bar" id="lost" role="alert" hidden></div>
+  <div class="bar" id="safety" role="alert" hidden></div>
+  <div class="bar" id="problem" role="alert" hidden></div>
+
+  <section class="empty" id="no-plant" aria-labelledby="no-plant-title" hidden>
+    <h2 id="no-plant-title">No real digester is connected</h2>
+    <p>This page shows the live readings, forecasts and feeding advice of a real digester as soon as its
+      sensors send data. Until then, open the simulated digester to see how the system works.</p>
+    <p><a class="button strong" href="/simulated/">Open the simulated digester</a></p>
+    <details>
+      <summary>What connecting a real digester needs</summary>
+      <ul class="steps">
+        <li>Sensors for gas, feed, temperature, pH and acids that send MQTT messages to
+          <code>biogas/&lt;plant&gt;/&lt;sensor&gt;</code>.</li>
+        <li>A model service for that digester, trained on its own logbook.</li>
+        <li>The backend started with <code>REAL_MODEL_URL</code> and <code>REAL_PLANT</code>. The README explains each step.</li>
+      </ul>
+    </details>
+  </section>
+
+  <main id="plant-view">
+    <section class="desk" aria-labelledby="advice-title">
+      <div class="advice">
+        <h2 id="advice-title">Loading the advice</h2>
+        <p id="advice-detail"></p>
+        <p id="advice-gas"></p>
+        <form id="decision" hidden>
+          <label for="note">Note <span class="quiet">(optional)</span></label>
+          <input id="note" maxlength="500" autocomplete="off">
+          <div class="buttons">
+            <button type="submit" value="accepted" class="strong">Accept</button>
+            <button type="submit" value="rejected">Reject</button>
+          </div>
+          <p class="quiet" id="decision-effect"></p>
+        </form>
+        <p id="decided" hidden></p>
+        <form id="target">
+          <label for="target-value">Gas target <span class="quiet">(m³ a day)</span></label>
+          <div class="buttons">
+            <input id="target-value" type="number" min="1" max="100000" step="any" inputmode="numeric">
+            <button type="submit">Set target</button>
+            <button type="button" id="target-clear">Clear</button>
+          </div>
+        </form>
+        <form id="control" hidden>
+          <fieldset>
+            <legend>Who decides</legend>
+            <label><input type="radio" name="control" value="hand" checked> You</label>
+            <label><input type="radio" name="control" value="automatic"> Automatic control</label>
+          </fieldset>
+          <p class="quiet" id="control-effect"></p>
+        </form>
+        <p class="message" id="message" role="status"></p>
+      </div>
+      <div class="instruments" id="instruments" role="group" aria-label="Digester instruments, last 3 days"></div>
+    </section>
+
+    <section class="process" aria-labelledby="process-title">
+      <div class="heading">
+        <h2 id="process-title">Process control</h2>
+        <p class="quiet" id="process-note"></p>
+      </div>
+      <div class="drawing" id="plant-drawing" role="region" aria-label="Drawing of the digester" tabindex="0"></div>
+      <div class="loops" id="loops"></div>
+      <p class="unwatched quiet" id="unwatched"><b></b><span></span></p>
+    </section>
+
+    <section class="forecast" aria-labelledby="gas-title">
+      <h2 id="gas-title">Gas and methane forecast</h2>
+      <div class="scroll" role="region" aria-labelledby="gas-title" tabindex="0">
+        <table id="forecast-table"></table>
+      </div>
+      <p class="quiet" id="gas-basis"></p>
+      <div class="chart" id="gas-chart"></div>
+      <h3>Feed, tonnes a day</h3>
+      <div class="chart" id="feed-chart"></div>
+      <details>
+        <summary>Daily values as a table</summary>
+        <div class="scroll tall" role="region" aria-label="Daily values" tabindex="0"><table id="daily-table"></table></div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

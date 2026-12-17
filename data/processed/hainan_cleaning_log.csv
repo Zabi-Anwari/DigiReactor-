@@ -1,0 +1,54 @@
+date,column,old,new,reason
+2014-04-12,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-13,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-14,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-15,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-16,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-17,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-18,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-19,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-20,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-21,gas_m3,0.0,,whole row is zero: log not filled in
+2014-04-29,Pig Manure (t),6820.0,6.82,kilograms typed as tonnes
+2014-05-14,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-05-16,gas_m3,1658.0,,purified gas exceeds raw gas: gas meter error
+2014-05-18,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-05-23,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-05-24,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-05-28,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-05-30,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-06-10,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-06-11,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-06-12,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-06-14,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-06-17,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-06-20,gas_m3,2225.0,,purified gas exceeds raw gas: gas meter error
+2014-06-30,gas_m3,0.0,,whole row is zero: log not filled in
+2014-07-02,gas_m3,3597.0,,purified gas exceeds raw gas: gas meter error
+2014-07-13,gas_m3,0.0,,purified gas exceeds raw gas: gas meter error
+2014-07-18,gas_m3,0.0,,whole row is zero: log not filled in
+2014-07-19,gas_m3,0.0,,whole row is zero: log not filled in
+2014-07-20,gas_m3,0.0,,whole row is zero: log not filled in
+2014-07-31,gas_m3,0.0,,whole row is zero: log not filled in
+2014-08-30,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-09-16,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2014-10-26,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-01-31,gas_m3,0.0,,whole row is zero: log not filled in
+2015-02-28,gas_m3,0.0,,whole row is zero: log not filled in
+2015-05-17,gas_m3,1252.0,,purified gas exceeds raw gas: gas meter error
+2015-07-05,gas_m3,1054.0,,purified gas exceeds raw gas: gas meter error
+2015-07-17,gas_m3,1099.0,,purified gas exceeds raw gas: gas meter error
+2015-10-22,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-11-20,gas_m3,9.0,9.0,"operating stop: value kept, day flagged"
+2015-12-20,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-21,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-22,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-23,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-24,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-25,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-26,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2015-12-29,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2016-03-15,Project electricity use/kWh,`6666,6666.0,stray character in number
+2016-07-09,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2016-07-10,gas_m3,0.0,0.0,"operating stop: value kept, day flagged"
+2016-08-18,gas_m3,0.0,,whole row is zero: log not filled in

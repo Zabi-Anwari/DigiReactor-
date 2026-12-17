@@ -1,0 +1,661 @@
+case,rules,plant,died,lowest_ph,gas_share_of_start
+"sick at once, sensors true",before,300,False,7.096,0.705
+"sick at once, sensors true",now,300,False,7.142,0.763
+"sick at once, acid sensor stuck",before,300,True,4.249,0.396
+"sick at once, acid sensor stuck",now,300,False,7.167,0.603
+"sick at once, pH and acid sensors stuck",before,300,True,4.249,0.39
+"sick at once, pH and acid sensors stuck",now,300,False,7.328,0.336
+"sick at once, pH and acid sensors wrong but not stuck",before,300,True,4.249,0.39
+"sick at once, pH and acid sensors wrong but not stuck",now,300,False,6.882,0.886
+"sick slowly, sensors true",before,300,False,7.072,0.786
+"sick slowly, sensors true",now,300,False,7.072,0.783
+"sick slowly, acid sensor stuck",before,300,True,4.249,0.604
+"sick slowly, acid sensor stuck",now,300,False,6.902,0.809
+"sick slowly, pH and acid sensors stuck",before,300,True,4.249,0.602
+"sick slowly, pH and acid sensors stuck",now,300,False,7.124,0.713
+"sick slowly, pH and acid sensors wrong but not stuck",before,300,True,4.249,0.603
+"sick slowly, pH and acid sensors wrong but not stuck",now,300,True,4.249,0.607
+"sick at once, connection lost",before,300,True,4.249,0.45
+"sick at once, connection lost",now,300,False,7.134,0.757
+"healthy, connection lost",before,300,False,7.38,1.011
+"healthy, connection lost",now,300,False,7.373,0.787
+"healthy, pH and acid sensors stuck",before,300,False,7.381,1.063
+"healthy, pH and acid sensors stuck",now,300,False,7.385,0.931
+"sick at once, sensors true",before,301,False,7.052,0.639
+"sick at once, sensors true",now,301,False,7.043,0.661
+"sick at once, acid sensor stuck",before,301,True,4.249,0.363
+"sick at once, acid sensor stuck",now,301,False,7.055,0.548
+"sick at once, pH and acid sensors stuck",before,301,True,4.249,0.357
+"sick at once, pH and acid sensors stuck",now,301,False,7.25,0.323
+"sick at once, pH and acid sensors wrong but not stuck",before,301,True,4.249,0.357
+"sick at once, pH and acid sensors wrong but not stuck",now,301,False,6.788,0.809
+"sick slowly, sensors true",before,301,False,7.016,0.734
+"sick slowly, sensors true",now,301,False,7.016,0.732
+"sick slowly, acid sensor stuck",before,301,True,4.249,0.559
+"sick slowly, acid sensor stuck",now,301,False,6.926,0.716
+"sick slowly, pH and acid sensors stuck",before,301,True,4.249,0.557
+"sick slowly, pH and acid sensors stuck",now,301,False,7.084,0.558
+"sick slowly, pH and acid sensors wrong but not stuck",before,301,True,4.249,0.557
+"sick slowly, pH and acid sensors wrong but not stuck",now,301,True,4.249,0.561
+"sick at once, connection lost",before,301,True,4.249,0.397
+"sick at once, connection lost",now,301,False,7.012,0.629
+"healthy, connection lost",before,301,False,7.305,0.945
+"healthy, connection lost",now,301,False,7.291,0.735
+"healthy, pH and acid sensors stuck",before,301,False,7.3,0.993
+"healthy, pH and acid sensors stuck",now,301,False,7.305,0.876
+"sick at once, sensors true",before,302,False,7.13,0.685
+"sick at once, sensors true",now,302,False,7.169,0.706
+"sick at once, acid sensor stuck",before,302,True,4.249,0.388
+"sick at once, acid sensor stuck",now,302,False,7.232,0.568
+"sick at once, pH and acid sensors stuck",before,302,True,4.249,0.374
+"sick at once, pH and acid sensors stuck",now,302,False,7.391,0.313
+"sick at once, pH and acid sensors wrong but not stuck",before,302,True,4.249,0.373
+"sick at once, pH and acid sensors wrong but not stuck",now,302,False,6.986,0.853
+"sick slowly, sensors true",before,302,False,7.148,0.804
+"sick slowly, sensors true",now,302,False,7.148,0.804
+"sick slowly, acid sensor stuck",before,302,True,4.249,0.6
+"sick slowly, acid sensor stuck",now,302,False,7.132,0.733
+"sick slowly, pH and acid sensors stuck",before,302,True,4.249,0.598
+"sick slowly, pH and acid sensors stuck",now,302,False,7.276,0.58
+"sick slowly, pH and acid sensors wrong but not stuck",before,302,True,4.249,0.597
+"sick slowly, pH and acid sensors wrong but not stuck",now,302,True,4.249,0.613
+"sick at once, connection lost",before,302,True,4.249,0.452
+"sick at once, connection lost",now,302,False,7.211,0.741
+"healthy, connection lost",before,302,False,7.424,0.99
+"healthy, connection lost",now,302,False,7.417,0.769
+"healthy, pH and acid sensors stuck",before,302,False,7.42,1.027
+"healthy, pH and acid sensors stuck",now,302,False,7.425,0.874
+"sick at once, sensors true",before,303,False,7.085,0.729
+"sick at once, sensors true",now,303,False,7.097,0.732
+"sick at once, acid sensor stuck",before,303,True,4.249,0.385
+"sick at once, acid sensor stuck",now,303,False,7.127,0.578
+"sick at once, pH and acid sensors stuck",before,303,True,4.249,0.382
+"sick at once, pH and acid sensors stuck",now,303,False,7.321,0.331
+"sick at once, pH and acid sensors wrong but not stuck",before,303,True,4.249,0.382
+"sick at once, pH and acid sensors wrong but not stuck",now,303,True,4.249,0.454
+"sick slowly, sensors true",before,303,False,7.101,0.791
+"sick slowly, sensors true",now,303,False,7.101,0.791
+"sick slowly, acid sensor stuck",before,303,True,4.249,0.594
+"sick slowly, acid sensor stuck",now,303,False,6.804,0.734
+"sick slowly, pH and acid sensors stuck",before,303,True,4.249,0.593
+"sick slowly, pH and acid sensors stuck",now,303,False,7.148,0.693
+"sick slowly, pH and acid sensors wrong but not stuck",before,303,True,4.249,0.593
+"sick slowly, pH and acid sensors wrong but not stuck",now,303,True,4.249,0.595
+"sick at once, connection lost",before,303,True,4.249,0.431
+"sick at once, connection lost",now,303,False,7.117,0.747
+"healthy, connection lost",before,303,False,7.372,0.993
+"healthy, connection lost",now,303,False,7.367,0.775
+"healthy, pH and acid sensors stuck",before,303,False,7.373,1.064
+"healthy, pH and acid sensors stuck",now,303,False,7.377,0.915
+"sick at once, sensors true",before,304,False,7.049,0.706
+"sick at once, sensors true",now,304,False,7.075,0.705
+"sick at once, acid sensor stuck",before,304,True,4.249,0.381
+"sick at once, acid sensor stuck",now,304,False,6.932,0.657
+"sick at once, pH and acid sensors stuck",before,304,True,4.249,0.38
+"sick at once, pH and acid sensors stuck",now,304,False,7.26,0.339
+"sick at once, pH and acid sensors wrong but not stuck",before,304,True,4.249,0.38
+"sick at once, pH and acid sensors wrong but not stuck",now,304,True,4.249,0.445
+"sick slowly, sensors true",before,304,False,7.056,0.787
+"sick slowly, sensors true",now,304,False,7.056,0.785
+"sick slowly, acid sensor stuck",before,304,True,4.249,0.605
+"sick slowly, acid sensor stuck",now,304,False,6.885,0.764
+"sick slowly, pH and acid sensors stuck",before,304,True,4.249,0.603
+"sick slowly, pH and acid sensors stuck",now,304,False,7.068,0.604
+"sick slowly, pH and acid sensors wrong but not stuck",before,304,True,4.249,0.604
+"sick slowly, pH and acid sensors wrong but not stuck",now,304,True,4.249,0.606
+"sick at once, connection lost",before,304,True,4.249,0.409
+"sick at once, connection lost",now,304,False,6.965,0.693
+"healthy, connection lost",before,304,False,7.316,1.034
+"healthy, connection lost",now,304,False,7.304,0.804
+"healthy, pH and acid sensors stuck",before,304,False,7.313,1.076
+"healthy, pH and acid sensors stuck",now,304,False,7.317,0.946
+"sick at once, sensors true",before,305,False,7.206,0.775
+"sick at once, sensors true",now,305,False,7.253,0.775
+"sick at once, acid sensor stuck",before,305,True,4.249,0.428
+"sick at once, acid sensor stuck",now,305,False,7.214,0.701
+"sick at once, pH and acid sensors stuck",before,305,True,4.249,0.416
+"sick at once, pH and acid sensors stuck",now,305,False,7.428,0.353
+"sick at once, pH and acid sensors wrong but not stuck",before,305,True,4.249,0.416
+"sick at once, pH and acid sensors wrong but not stuck",now,305,False,7.036,0.925
+"sick slowly, sensors true",before,305,False,7.219,0.852
+"sick slowly, sensors true",now,305,False,7.219,0.852
+"sick slowly, acid sensor stuck",before,305,True,4.249,0.649
+"sick slowly, acid sensor stuck",now,305,False,7.201,0.815
+"sick slowly, pH and acid sensors stuck",before,305,True,4.249,0.646
+"sick slowly, pH and acid sensors stuck",now,305,False,7.319,0.602
+"sick slowly, pH and acid sensors wrong but not stuck",before,305,True,4.249,0.646
+"sick slowly, pH and acid sensors wrong but not stuck",now,305,True,4.249,0.664
+"sick at once, connection lost",before,305,True,4.249,0.501
+"sick at once, connection lost",now,305,False,7.274,0.775
+"healthy, connection lost",before,305,False,7.461,1.034
+"healthy, connection lost",now,305,False,7.454,0.804
+"healthy, pH and acid sensors stuck",before,305,False,7.458,1.093
+"healthy, pH and acid sensors stuck",now,305,False,7.465,0.965
+"sick at once, sensors true",before,306,False,7.212,0.759
+"sick at once, sensors true",now,306,False,7.231,0.754
+"sick at once, acid sensor stuck",before,306,True,4.249,0.398
+"sick at once, acid sensor stuck",now,306,False,7.144,0.714
+"sick at once, pH and acid sensors stuck",before,306,True,4.249,0.395
+"sick at once, pH and acid sensors stuck",now,306,False,7.419,0.344
+"sick at once, pH and acid sensors wrong but not stuck",before,306,True,4.249,0.394
+"sick at once, pH and acid sensors wrong but not stuck",now,306,False,6.656,0.909
+"sick slowly, sensors true",before,306,False,7.216,0.839
+"sick slowly, sensors true",now,306,False,7.216,0.839
+"sick slowly, acid sensor stuck",before,306,True,4.249,0.629
+"sick slowly, acid sensor stuck",now,306,False,7.098,0.848
+"sick slowly, pH and acid sensors stuck",before,306,True,4.249,0.628
+"sick slowly, pH and acid sensors stuck",now,306,False,7.262,0.622
+"sick slowly, pH and acid sensors wrong but not stuck",before,306,True,4.249,0.626
+"sick slowly, pH and acid sensors wrong but not stuck",now,306,True,4.249,0.648
+"sick at once, connection lost",before,306,True,4.249,0.457
+"sick at once, connection lost",now,306,False,7.253,0.763
+"healthy, connection lost",before,306,False,7.471,1.003
+"healthy, connection lost",now,306,False,7.461,0.784
+"healthy, pH and acid sensors stuck",before,306,False,7.466,1.061
+"healthy, pH and acid sensors stuck",now,306,False,7.47,0.951
+"sick at once, sensors true",before,307,False,7.127,0.786
+"sick at once, sensors true",now,307,False,7.142,0.778
+"sick at once, acid sensor stuck",before,307,True,4.249,0.408
+"sick at once, acid sensor stuck",now,307,False,7.15,0.692
+"sick at once, pH and acid sensors stuck",before,307,True,4.249,0.404
+"sick at once, pH and acid sensors stuck",now,307,False,7.315,0.371
+"sick at once, pH and acid sensors wrong but not stuck",before,307,True,4.249,0.405
+"sick at once, pH and acid sensors wrong but not stuck",now,307,False,6.862,0.93
+"sick slowly, sensors true",before,307,False,7.091,0.823
+"sick slowly, sensors true",now,307,False,7.091,0.82
+"sick slowly, acid sensor stuck",before,307,True,4.249,0.633
+"sick slowly, acid sensor stuck",now,307,False,6.831,0.866
+"sick slowly, pH and acid sensors stuck",before,307,True,4.249,0.629
+"sick slowly, pH and acid sensors stuck",now,307,False,7.156,0.678
+"sick slowly, pH and acid sensors wrong but not stuck",before,307,True,4.249,0.629
+"sick slowly, pH and acid sensors wrong but not stuck",now,307,True,4.249,0.633
+"sick at once, connection lost",before,307,True,4.249,0.46
+"sick at once, connection lost",now,307,False,7.161,0.791
+"healthy, connection lost",before,307,False,7.405,1.04
+"healthy, connection lost",now,307,False,7.392,0.815
+"healthy, pH and acid sensors stuck",before,307,False,7.4,1.095
+"healthy, pH and acid sensors stuck",now,307,False,7.406,0.971
+"sick at once, sensors true",before,308,False,7.184,0.789
+"sick at once, sensors true",now,308,False,7.268,0.766
+"sick at once, acid sensor stuck",before,308,True,4.249,0.424
+"sick at once, acid sensor stuck",now,308,False,7.296,0.59
+"sick at once, pH and acid sensors stuck",before,308,True,4.249,0.417
+"sick at once, pH and acid sensors stuck",now,308,False,7.415,0.344
+"sick at once, pH and acid sensors wrong but not stuck",before,308,True,4.249,0.417
+"sick at once, pH and acid sensors wrong but not stuck",now,308,False,7.137,0.896
+"sick slowly, sensors true",before,308,False,7.183,0.844
+"sick slowly, sensors true",now,308,False,7.183,0.844
+"sick slowly, acid sensor stuck",before,308,True,4.249,0.632
+"sick slowly, acid sensor stuck",now,308,False,6.968,0.825
+"sick slowly, pH and acid sensors stuck",before,308,True,4.249,0.63
+"sick slowly, pH and acid sensors stuck",now,308,False,7.26,0.71
+"sick slowly, pH and acid sensors wrong but not stuck",before,308,True,4.249,0.63
+"sick slowly, pH and acid sensors wrong but not stuck",now,308,True,4.249,0.638
+"sick at once, connection lost",before,308,True,4.249,0.518
+"sick at once, connection lost",now,308,False,7.259,0.769
+"healthy, connection lost",before,308,False,7.452,1.023
+"healthy, connection lost",now,308,False,7.448,0.799
+"healthy, pH and acid sensors stuck",before,308,False,7.452,1.088
+"healthy, pH and acid sensors stuck",now,308,False,7.457,0.933
+"sick at once, sensors true",before,309,False,7.097,0.738
+"sick at once, sensors true",now,309,False,7.151,0.725
+"sick at once, acid sensor stuck",before,309,True,4.249,0.395
+"sick at once, acid sensor stuck",now,309,False,6.91,0.725
+"sick at once, pH and acid sensors stuck",before,309,True,4.249,0.391
+"sick at once, pH and acid sensors stuck",now,309,False,7.35,0.348
+"sick at once, pH and acid sensors wrong but not stuck",before,309,True,4.249,0.391
+"sick at once, pH and acid sensors wrong but not stuck",now,309,True,4.249,0.456
+"sick slowly, sensors true",before,309,False,7.081,0.842
+"sick slowly, sensors true",now,309,False,7.081,0.842
+"sick slowly, acid sensor stuck",before,309,True,4.249,0.628
+"sick slowly, acid sensor stuck",now,309,False,6.919,0.83
+"sick slowly, pH and acid sensors stuck",before,309,True,4.249,0.626
+"sick slowly, pH and acid sensors stuck",now,309,False,7.171,0.733
+"sick slowly, pH and acid sensors wrong but not stuck",before,309,True,4.249,0.627
+"sick slowly, pH and acid sensors wrong but not stuck",now,309,True,4.249,0.632
+"sick at once, connection lost",before,309,True,4.249,0.437
+"sick at once, connection lost",now,309,False,7.115,0.692
+"healthy, connection lost",before,309,False,7.389,1.028
+"healthy, connection lost",now,309,False,7.386,0.8
+"healthy, pH and acid sensors stuck",before,309,False,7.388,1.085
+"healthy, pH and acid sensors stuck",now,309,False,7.393,0.952
+"sick at once, sensors true",before,310,False,7.073,0.737
+"sick at once, sensors true",now,310,False,7.106,0.766
+"sick at once, acid sensor stuck",before,310,True,4.249,0.392
+"sick at once, acid sensor stuck",now,310,False,6.981,0.694
+"sick at once, pH and acid sensors stuck",before,310,True,4.249,0.389
+"sick at once, pH and acid sensors stuck",now,310,False,7.319,0.339
+"sick at once, pH and acid sensors wrong but not stuck",before,310,True,4.249,0.39
+"sick at once, pH and acid sensors wrong but not stuck",now,310,True,4.249,0.452
+"sick slowly, sensors true",before,310,False,7.104,0.842
+"sick slowly, sensors true",now,310,False,7.103,0.802
+"sick slowly, acid sensor stuck",before,310,True,4.249,0.618
+"sick slowly, acid sensor stuck",now,310,False,6.996,0.791
+"sick slowly, pH and acid sensors stuck",before,310,True,4.249,0.617
+"sick slowly, pH and acid sensors stuck",now,310,False,7.165,0.713
+"sick slowly, pH and acid sensors wrong but not stuck",before,310,True,4.249,0.617
+"sick slowly, pH and acid sensors wrong but not stuck",now,310,True,4.249,0.62
+"sick at once, connection lost",before,310,True,4.249,0.427
+"sick at once, connection lost",now,310,False,7.09,0.709
+"healthy, connection lost",before,310,False,7.372,1.051
+"healthy, connection lost",now,310,False,7.365,0.817
+"healthy, pH and acid sensors stuck",before,310,False,7.374,1.091
+"healthy, pH and acid sensors stuck",now,310,False,7.377,0.94
+"sick at once, sensors true",before,311,False,7.184,0.815
+"sick at once, sensors true",now,311,False,7.22,0.812
+"sick at once, acid sensor stuck",before,311,True,4.249,0.411
+"sick at once, acid sensor stuck",now,311,False,7.054,0.767
+"sick at once, pH and acid sensors stuck",before,311,True,4.249,0.409
+"sick at once, pH and acid sensors stuck",now,311,False,7.411,0.349
+"sick at once, pH and acid sensors wrong but not stuck",before,311,True,4.249,0.409
+"sick at once, pH and acid sensors wrong but not stuck",now,311,True,4.249,0.469
+"sick slowly, sensors true",before,311,False,7.211,0.874
+"sick slowly, sensors true",now,311,False,7.211,0.874
+"sick slowly, acid sensor stuck",before,311,True,4.249,0.65
+"sick slowly, acid sensor stuck",now,311,False,7.134,0.832
+"sick slowly, pH and acid sensors stuck",before,311,True,4.249,0.646
+"sick slowly, pH and acid sensors stuck",now,311,False,7.318,0.599
+"sick slowly, pH and acid sensors wrong but not stuck",before,311,True,4.249,0.646
+"sick slowly, pH and acid sensors wrong but not stuck",now,311,True,4.249,0.657
+"sick at once, connection lost",before,311,True,4.249,0.46
+"sick at once, connection lost",now,311,False,7.273,0.801
+"healthy, connection lost",before,311,False,7.469,1.046
+"healthy, connection lost",now,311,False,7.462,0.821
+"healthy, pH and acid sensors stuck",before,311,False,7.469,1.126
+"healthy, pH and acid sensors stuck",now,311,False,7.471,0.973
+"sick at once, sensors true",before,312,False,7.008,0.697
+"sick at once, sensors true",now,312,False,7.011,0.701
+"sick at once, acid sensor stuck",before,312,True,4.249,0.383
+"sick at once, acid sensor stuck",now,312,False,6.867,0.655
+"sick at once, pH and acid sensors stuck",before,312,True,4.249,0.38
+"sick at once, pH and acid sensors stuck",now,312,False,7.218,0.342
+"sick at once, pH and acid sensors wrong but not stuck",before,312,True,4.249,0.38
+"sick at once, pH and acid sensors wrong but not stuck",now,312,True,4.249,0.435
+"sick slowly, sensors true",before,312,False,7.007,0.797
+"sick slowly, sensors true",now,312,False,7.006,0.795
+"sick slowly, acid sensor stuck",before,312,True,4.249,0.609
+"sick slowly, acid sensor stuck",now,312,False,6.802,0.754
+"sick slowly, pH and acid sensors stuck",before,312,True,4.249,0.607
+"sick slowly, pH and acid sensors stuck",now,312,False,7.009,0.611
+"sick slowly, pH and acid sensors wrong but not stuck",before,312,True,4.249,0.607
+"sick slowly, pH and acid sensors wrong but not stuck",now,312,True,4.249,0.607
+"sick at once, connection lost",before,312,True,4.249,0.403
+"sick at once, connection lost",now,312,False,6.898,0.692
+"healthy, connection lost",before,312,False,7.278,1.034
+"healthy, connection lost",now,312,False,7.272,0.803
+"healthy, pH and acid sensors stuck",before,312,False,7.277,1.089
+"healthy, pH and acid sensors stuck",now,312,False,7.283,0.943
+"sick at once, sensors true",before,313,False,7.064,0.732
+"sick at once, sensors true",now,313,False,7.082,0.712
+"sick at once, acid sensor stuck",before,313,True,4.249,0.404
+"sick at once, acid sensor stuck",now,313,False,6.98,0.667
+"sick at once, pH and acid sensors stuck",before,313,True,4.249,0.4
+"sick at once, pH and acid sensors stuck",now,313,False,7.171,0.365
+"sick at once, pH and acid sensors wrong but not stuck",before,313,True,4.249,0.4
+"sick at once, pH and acid sensors wrong but not stuck",now,313,True,4.249,0.465
+"sick slowly, sensors true",before,313,False,6.988,0.818
+"sick slowly, sensors true",now,313,False,6.988,0.818
+"sick slowly, acid sensor stuck",before,313,True,4.249,0.614
+"sick slowly, acid sensor stuck",now,313,False,6.775,0.742
+"sick slowly, pH and acid sensors stuck",before,313,True,4.249,0.613
+"sick slowly, pH and acid sensors stuck",now,313,False,6.919,0.743
+"sick slowly, pH and acid sensors wrong but not stuck",before,313,True,4.249,0.613
+"sick slowly, pH and acid sensors wrong but not stuck",now,313,True,4.249,0.614
+"sick at once, connection lost",before,313,True,4.249,0.43
+"sick at once, connection lost",now,313,False,6.968,0.71
+"healthy, connection lost",before,313,False,7.301,1.053
+"healthy, connection lost",now,313,False,7.292,0.826
+"healthy, pH and acid sensors stuck",before,313,False,7.299,1.115
+"healthy, pH and acid sensors stuck",now,313,False,7.307,0.964
+"sick at once, sensors true",before,314,False,7.073,0.718
+"sick at once, sensors true",now,314,False,7.081,0.721
+"sick at once, acid sensor stuck",before,314,True,4.249,0.394
+"sick at once, acid sensor stuck",now,314,False,6.987,0.637
+"sick at once, pH and acid sensors stuck",before,314,True,4.249,0.391
+"sick at once, pH and acid sensors stuck",now,314,False,7.276,0.332
+"sick at once, pH and acid sensors wrong but not stuck",before,314,True,4.249,0.391
+"sick at once, pH and acid sensors wrong but not stuck",now,314,True,4.249,0.447
+"sick slowly, sensors true",before,314,False,7.076,0.816
+"sick slowly, sensors true",now,314,False,7.076,0.816
+"sick slowly, acid sensor stuck",before,314,True,4.249,0.621
+"sick slowly, acid sensor stuck",now,314,False,6.945,0.762
+"sick slowly, pH and acid sensors stuck",before,314,True,4.249,0.619
+"sick slowly, pH and acid sensors stuck",now,314,False,7.116,0.599
+"sick slowly, pH and acid sensors wrong but not stuck",before,314,True,4.249,0.619
+"sick slowly, pH and acid sensors wrong but not stuck",now,314,True,4.249,0.624
+"sick at once, connection lost",before,314,True,4.249,0.427
+"sick at once, connection lost",now,314,False,7.017,0.702
+"healthy, connection lost",before,314,False,7.339,1.053
+"healthy, connection lost",now,314,False,7.331,0.819
+"healthy, pH and acid sensors stuck",before,314,False,7.334,1.088
+"healthy, pH and acid sensors stuck",now,314,False,7.34,0.926
+"sick at once, sensors true",before,315,False,7.015,0.706
+"sick at once, sensors true",now,315,False,7.03,0.7
+"sick at once, acid sensor stuck",before,315,True,4.249,0.387
+"sick at once, acid sensor stuck",now,315,False,7.009,0.589
+"sick at once, pH and acid sensors stuck",before,315,True,4.249,0.386
+"sick at once, pH and acid sensors stuck",now,315,False,7.239,0.335
+"sick at once, pH and acid sensors wrong but not stuck",before,315,True,4.249,0.387
+"sick at once, pH and acid sensors wrong but not stuck",now,315,True,4.249,0.455
+"sick slowly, sensors true",before,315,False,6.973,0.807
+"sick slowly, sensors true",now,315,False,6.973,0.807
+"sick slowly, acid sensor stuck",before,315,True,4.249,0.617
+"sick slowly, acid sensor stuck",now,315,False,6.767,0.722
+"sick slowly, pH and acid sensors stuck",before,315,True,4.249,0.616
+"sick slowly, pH and acid sensors stuck",now,315,False,7.061,0.697
+"sick slowly, pH and acid sensors wrong but not stuck",before,315,True,4.249,0.617
+"sick slowly, pH and acid sensors wrong but not stuck",now,315,True,4.249,0.617
+"sick at once, connection lost",before,315,True,4.249,0.415
+"sick at once, connection lost",now,315,False,6.956,0.698
+"healthy, connection lost",before,315,False,7.295,1.045
+"healthy, connection lost",now,315,False,7.288,0.813
+"healthy, pH and acid sensors stuck",before,315,False,7.293,1.107
+"healthy, pH and acid sensors stuck",now,315,False,7.3,0.923
+"sick at once, sensors true",before,316,False,7.077,0.726
+"sick at once, sensors true",now,316,False,7.119,0.761
+"sick at once, acid sensor stuck",before,316,True,4.249,0.409
+"sick at once, acid sensor stuck",now,316,False,7.12,0.614
+"sick at once, pH and acid sensors stuck",before,316,True,4.249,0.399
+"sick at once, pH and acid sensors stuck",now,316,False,7.323,0.337
+"sick at once, pH and acid sensors wrong but not stuck",before,316,True,4.249,0.399
+"sick at once, pH and acid sensors wrong but not stuck",now,316,False,6.743,0.921
+"sick slowly, sensors true",before,316,False,7.1,0.8
+"sick slowly, sensors true",now,316,False,7.1,0.8
+"sick slowly, acid sensor stuck",before,316,True,4.249,0.612
+"sick slowly, acid sensor stuck",now,316,False,7.053,0.762
+"sick slowly, pH and acid sensors stuck",before,316,True,4.249,0.611
+"sick slowly, pH and acid sensors stuck",now,316,False,7.207,0.569
+"sick slowly, pH and acid sensors wrong but not stuck",before,316,True,4.249,0.611
+"sick slowly, pH and acid sensors wrong but not stuck",now,316,True,4.249,0.617
+"sick at once, connection lost",before,316,True,4.249,0.456
+"sick at once, connection lost",now,316,False,7.147,0.761
+"healthy, connection lost",before,316,False,7.365,1.022
+"healthy, connection lost",now,316,False,7.352,0.793
+"healthy, pH and acid sensors stuck",before,316,False,7.364,1.091
+"healthy, pH and acid sensors stuck",now,316,False,7.365,0.937
+"sick at once, sensors true",before,317,False,6.998,0.734
+"sick at once, sensors true",now,317,False,6.998,0.712
+"sick at once, acid sensor stuck",before,317,True,4.249,0.389
+"sick at once, acid sensor stuck",now,317,False,6.963,0.646
+"sick at once, pH and acid sensors stuck",before,317,True,4.249,0.388
+"sick at once, pH and acid sensors stuck",now,317,False,7.25,0.341
+"sick at once, pH and acid sensors wrong but not stuck",before,317,True,4.249,0.388
+"sick at once, pH and acid sensors wrong but not stuck",now,317,True,4.249,0.43
+"sick slowly, sensors true",before,317,False,7.013,0.835
+"sick slowly, sensors true",now,317,False,7.013,0.833
+"sick slowly, acid sensor stuck",before,317,True,4.249,0.621
+"sick slowly, acid sensor stuck",now,317,False,6.823,0.779
+"sick slowly, pH and acid sensors stuck",before,317,True,4.249,0.62
+"sick slowly, pH and acid sensors stuck",now,317,False,7.063,0.631
+"sick slowly, pH and acid sensors wrong but not stuck",before,317,True,4.249,0.62
+"sick slowly, pH and acid sensors wrong but not stuck",now,317,True,4.249,0.619
+"sick at once, connection lost",before,317,True,4.249,0.413
+"sick at once, connection lost",now,317,False,6.946,0.711
+"healthy, connection lost",before,317,False,7.305,1.07
+"healthy, connection lost",now,317,False,7.298,0.829
+"healthy, pH and acid sensors stuck",before,317,False,7.298,1.112
+"healthy, pH and acid sensors stuck",now,317,False,7.307,0.953
+"sick at once, sensors true",before,318,False,7.197,0.796
+"sick at once, sensors true",now,318,False,7.244,0.794
+"sick at once, acid sensor stuck",before,318,True,4.249,0.424
+"sick at once, acid sensor stuck",now,318,False,7.214,0.663
+"sick at once, pH and acid sensors stuck",before,318,True,4.249,0.416
+"sick at once, pH and acid sensors stuck",now,318,False,7.43,0.33
+"sick at once, pH and acid sensors wrong but not stuck",before,318,True,4.249,0.414
+"sick at once, pH and acid sensors wrong but not stuck",now,318,False,6.927,0.944
+"sick slowly, sensors true",before,318,False,7.198,0.868
+"sick slowly, sensors true",now,318,False,7.198,0.868
+"sick slowly, acid sensor stuck",before,318,True,4.249,0.645
+"sick slowly, acid sensor stuck",now,318,False,7.137,0.79
+"sick slowly, pH and acid sensors stuck",before,318,True,4.249,0.642
+"sick slowly, pH and acid sensors stuck",now,318,False,7.309,0.696
+"sick slowly, pH and acid sensors wrong but not stuck",before,318,True,4.249,0.64
+"sick slowly, pH and acid sensors wrong but not stuck",now,318,True,4.249,0.656
+"sick at once, connection lost",before,318,True,4.249,0.507
+"sick at once, connection lost",now,318,False,7.281,0.786
+"healthy, connection lost",before,318,False,7.464,1.04
+"healthy, connection lost",now,318,False,7.462,0.811
+"healthy, pH and acid sensors stuck",before,318,False,7.464,1.107
+"healthy, pH and acid sensors stuck",now,318,False,7.468,0.926
+"sick at once, sensors true",before,319,False,7.156,0.741
+"sick at once, sensors true",now,319,False,7.154,0.734
+"sick at once, acid sensor stuck",before,319,True,4.249,0.393
+"sick at once, acid sensor stuck",now,319,False,7.05,0.677
+"sick at once, pH and acid sensors stuck",before,319,True,4.249,0.39
+"sick at once, pH and acid sensors stuck",now,319,False,7.363,0.334
+"sick at once, pH and acid sensors wrong but not stuck",before,319,True,4.249,0.39
+"sick at once, pH and acid sensors wrong but not stuck",now,319,True,4.249,0.453
+"sick slowly, sensors true",before,319,False,7.15,0.839
+"sick slowly, sensors true",now,319,False,7.15,0.838
+"sick slowly, acid sensor stuck",before,319,True,4.249,0.613
+"sick slowly, acid sensor stuck",now,319,False,7.02,0.791
+"sick slowly, pH and acid sensors stuck",before,319,True,4.249,0.609
+"sick slowly, pH and acid sensors stuck",now,319,False,7.16,0.7
+"sick slowly, pH and acid sensors wrong but not stuck",before,319,True,4.249,0.61
+"sick slowly, pH and acid sensors wrong but not stuck",now,319,True,4.249,0.614
+"sick at once, connection lost",before,319,True,4.249,0.435
+"sick at once, connection lost",now,319,False,7.154,0.689
+"healthy, connection lost",before,319,False,7.418,1.024
+"healthy, connection lost",now,319,False,7.412,0.799
+"healthy, pH and acid sensors stuck",before,319,False,7.417,1.064
+"healthy, pH and acid sensors stuck",now,319,False,7.418,0.925
+"sick at once, sensors true",before,320,False,7.117,0.796
+"sick at once, sensors true",now,320,False,7.149,0.805
+"sick at once, acid sensor stuck",before,320,True,4.249,0.424
+"sick at once, acid sensor stuck",now,320,False,7.161,0.68
+"sick at once, pH and acid sensors stuck",before,320,True,4.249,0.418
+"sick at once, pH and acid sensors stuck",now,320,False,7.291,0.374
+"sick at once, pH and acid sensors wrong but not stuck",before,320,True,4.249,0.419
+"sick at once, pH and acid sensors wrong but not stuck",now,320,False,6.577,0.97
+"sick slowly, sensors true",before,320,False,7.083,0.856
+"sick slowly, sensors true",now,320,False,7.083,0.856
+"sick slowly, acid sensor stuck",before,320,True,4.249,0.642
+"sick slowly, acid sensor stuck",now,320,False,6.765,0.812
+"sick slowly, pH and acid sensors stuck",before,320,True,4.249,0.641
+"sick slowly, pH and acid sensors stuck",now,320,False,7.125,0.757
+"sick slowly, pH and acid sensors wrong but not stuck",before,320,True,4.249,0.641
+"sick slowly, pH and acid sensors wrong but not stuck",now,320,True,4.249,0.644
+"sick at once, connection lost",before,320,True,4.249,0.472
+"sick at once, connection lost",now,320,False,7.163,0.803
+"healthy, connection lost",before,320,False,7.403,1.065
+"healthy, connection lost",now,320,False,7.399,0.832
+"healthy, pH and acid sensors stuck",before,320,False,7.406,1.131
+"healthy, pH and acid sensors stuck",now,320,False,7.408,0.989
+"sick at once, sensors true",before,321,False,7.175,0.756
+"sick at once, sensors true",now,321,False,7.223,0.728
+"sick at once, acid sensor stuck",before,321,True,4.249,0.413
+"sick at once, acid sensor stuck",now,321,False,7.243,0.611
+"sick at once, pH and acid sensors stuck",before,321,True,4.249,0.406
+"sick at once, pH and acid sensors stuck",now,321,False,7.385,0.347
+"sick at once, pH and acid sensors wrong but not stuck",before,321,True,4.249,0.406
+"sick at once, pH and acid sensors wrong but not stuck",now,321,False,7.018,0.88
+"sick slowly, sensors true",before,321,False,7.151,0.826
+"sick slowly, sensors true",now,321,False,7.151,0.826
+"sick slowly, acid sensor stuck",before,321,True,4.249,0.617
+"sick slowly, acid sensor stuck",now,321,False,7.014,0.823
+"sick slowly, pH and acid sensors stuck",before,321,True,4.249,0.614
+"sick slowly, pH and acid sensors stuck",now,321,False,7.216,0.717
+"sick slowly, pH and acid sensors wrong but not stuck",before,321,True,4.249,0.615
+"sick slowly, pH and acid sensors wrong but not stuck",now,321,True,4.249,0.622
+"sick at once, connection lost",before,321,True,4.249,0.497
+"sick at once, connection lost",now,321,False,7.219,0.739
+"healthy, connection lost",before,321,False,7.418,0.993
+"healthy, connection lost",now,321,False,7.413,0.772
+"healthy, pH and acid sensors stuck",before,321,False,7.418,1.056
+"healthy, pH and acid sensors stuck",now,321,False,7.423,0.938
+"sick at once, sensors true",before,322,False,7.028,0.732
+"sick at once, sensors true",now,322,False,7.058,0.74
+"sick at once, acid sensor stuck",before,322,True,4.249,0.393
+"sick at once, acid sensor stuck",now,322,False,6.761,0.632
+"sick at once, pH and acid sensors stuck",before,322,True,4.249,0.39
+"sick at once, pH and acid sensors stuck",now,322,False,7.263,0.345
+"sick at once, pH and acid sensors wrong but not stuck",before,322,True,4.249,0.39
+"sick at once, pH and acid sensors wrong but not stuck",now,322,True,4.249,0.432
+"sick slowly, sensors true",before,322,False,7.031,0.821
+"sick slowly, sensors true",now,322,False,7.031,0.821
+"sick slowly, acid sensor stuck",before,322,True,4.249,0.618
+"sick slowly, acid sensor stuck",now,322,False,6.789,0.794
+"sick slowly, pH and acid sensors stuck",before,322,True,4.249,0.616
+"sick slowly, pH and acid sensors stuck",now,322,False,6.95,0.746
+"sick slowly, pH and acid sensors wrong but not stuck",before,322,True,4.249,0.617
+"sick slowly, pH and acid sensors wrong but not stuck",now,322,True,4.249,0.617
+"sick at once, connection lost",before,322,True,4.249,0.412
+"sick at once, connection lost",now,322,False,6.991,0.716
+"healthy, connection lost",before,322,False,7.323,1.053
+"healthy, connection lost",now,322,False,7.32,0.822
+"healthy, pH and acid sensors stuck",before,322,False,7.327,1.112
+"healthy, pH and acid sensors stuck",now,322,False,7.331,0.973
+"sick at once, sensors true",before,323,False,7.043,0.739
+"sick at once, sensors true",now,323,False,7.042,0.738
+"sick at once, acid sensor stuck",before,323,True,4.249,0.405
+"sick at once, acid sensor stuck",now,323,False,6.816,0.666
+"sick at once, pH and acid sensors stuck",before,323,True,4.249,0.405
+"sick at once, pH and acid sensors stuck",now,323,False,7.078,0.362
+"sick at once, pH and acid sensors wrong but not stuck",before,323,True,4.249,0.405
+"sick at once, pH and acid sensors wrong but not stuck",now,323,True,4.249,0.412
+"sick slowly, sensors true",before,323,False,7.033,0.88
+"sick slowly, sensors true",now,323,False,7.033,0.878
+"sick slowly, acid sensor stuck",before,323,True,4.249,0.66
+"sick slowly, acid sensor stuck",now,323,False,6.665,0.727
+"sick slowly, pH and acid sensors stuck",before,323,True,4.249,0.66
+"sick slowly, pH and acid sensors stuck",now,323,False,6.733,0.765
+"sick slowly, pH and acid sensors wrong but not stuck",before,323,True,4.249,0.66
+"sick slowly, pH and acid sensors wrong but not stuck",now,323,True,4.249,0.659
+"sick at once, connection lost",before,323,True,4.249,0.407
+"sick at once, connection lost",now,323,False,6.68,0.782
+"healthy, connection lost",before,323,False,7.299,1.148
+"healthy, connection lost",now,323,False,7.295,0.903
+"healthy, pH and acid sensors stuck",before,323,False,7.301,1.215
+"healthy, pH and acid sensors stuck",now,323,False,7.307,1.011
+"sick at once, sensors true",before,324,False,6.962,0.688
+"sick at once, sensors true",now,324,False,6.986,0.719
+"sick at once, acid sensor stuck",before,324,True,4.249,0.402
+"sick at once, acid sensor stuck",now,324,False,6.697,0.619
+"sick at once, pH and acid sensors stuck",before,324,True,4.249,0.401
+"sick at once, pH and acid sensors stuck",now,324,False,7.206,0.362
+"sick at once, pH and acid sensors wrong but not stuck",before,324,True,4.249,0.401
+"sick at once, pH and acid sensors wrong but not stuck",now,324,True,4.249,0.41
+"sick slowly, sensors true",before,324,False,6.98,0.87
+"sick slowly, sensors true",now,324,False,6.98,0.869
+"sick slowly, acid sensor stuck",before,324,True,4.249,0.652
+"sick slowly, acid sensor stuck",now,324,False,6.748,0.805
+"sick slowly, pH and acid sensors stuck",before,324,True,4.249,0.651
+"sick slowly, pH and acid sensors stuck",now,324,False,6.748,0.794
+"sick slowly, pH and acid sensors wrong but not stuck",before,324,True,4.249,0.651
+"sick slowly, pH and acid sensors wrong but not stuck",now,324,True,4.249,0.651
+"sick at once, connection lost",before,324,True,4.249,0.404
+"sick at once, connection lost",now,324,False,6.339,0.756
+"healthy, connection lost",before,324,False,7.285,1.122
+"healthy, connection lost",now,324,False,7.273,0.878
+"healthy, pH and acid sensors stuck",before,324,False,7.277,1.184
+"healthy, pH and acid sensors stuck",now,324,False,7.286,1.032
+"sick at once, sensors true",before,325,False,7.114,0.8
+"sick at once, sensors true",now,325,False,7.082,0.733
+"sick at once, acid sensor stuck",before,325,True,4.249,0.395
+"sick at once, acid sensor stuck",now,325,False,6.953,0.759
+"sick at once, pH and acid sensors stuck",before,325,True,4.249,0.391
+"sick at once, pH and acid sensors stuck",now,325,False,7.325,0.358
+"sick at once, pH and acid sensors wrong but not stuck",before,325,True,4.249,0.391
+"sick at once, pH and acid sensors wrong but not stuck",now,325,True,4.249,0.423
+"sick slowly, sensors true",before,325,False,7.137,0.818
+"sick slowly, sensors true",now,325,False,7.137,0.818
+"sick slowly, acid sensor stuck",before,325,True,4.249,0.617
+"sick slowly, acid sensor stuck",now,325,False,7.055,0.8
+"sick slowly, pH and acid sensors stuck",before,325,True,4.249,0.615
+"sick slowly, pH and acid sensors stuck",now,325,False,7.285,0.573
+"sick slowly, pH and acid sensors wrong but not stuck",before,325,True,4.249,0.615
+"sick slowly, pH and acid sensors wrong but not stuck",now,325,True,4.249,0.627
+"sick at once, connection lost",before,325,True,4.249,0.429
+"sick at once, connection lost",now,325,False,7.152,0.803
+"healthy, connection lost",before,325,False,7.38,1.062
+"healthy, connection lost",now,325,False,7.375,0.827
+"healthy, pH and acid sensors stuck",before,325,False,7.384,1.113
+"healthy, pH and acid sensors stuck",now,325,False,7.386,0.973
+"sick at once, sensors true",before,326,False,7.146,0.714
+"sick at once, sensors true",now,326,False,7.109,0.715
+"sick at once, acid sensor stuck",before,326,True,4.249,0.382
+"sick at once, acid sensor stuck",now,326,False,7.136,0.587
+"sick at once, pH and acid sensors stuck",before,326,True,4.249,0.379
+"sick at once, pH and acid sensors stuck",now,326,False,7.328,0.339
+"sick at once, pH and acid sensors wrong but not stuck",before,326,True,4.249,0.38
+"sick at once, pH and acid sensors wrong but not stuck",now,326,True,4.249,0.452
+"sick slowly, sensors true",before,326,False,7.069,0.811
+"sick slowly, sensors true",now,326,False,7.069,0.811
+"sick slowly, acid sensor stuck",before,326,True,4.249,0.599
+"sick slowly, acid sensor stuck",now,326,False,6.793,0.752
+"sick slowly, pH and acid sensors stuck",before,326,True,4.249,0.597
+"sick slowly, pH and acid sensors stuck",now,326,False,7.157,0.705
+"sick slowly, pH and acid sensors wrong but not stuck",before,326,True,4.249,0.597
+"sick slowly, pH and acid sensors wrong but not stuck",now,326,True,4.249,0.601
+"sick at once, connection lost",before,326,True,4.249,0.423
+"sick at once, connection lost",now,326,False,7.116,0.658
+"healthy, connection lost",before,326,False,7.378,0.977
+"healthy, connection lost",now,326,False,7.369,0.765
+"healthy, pH and acid sensors stuck",before,326,False,7.376,1.049
+"healthy, pH and acid sensors stuck",now,326,False,7.381,0.922
+"sick at once, sensors true",before,327,False,7.174,0.784
+"sick at once, sensors true",now,327,False,7.233,0.784
+"sick at once, acid sensor stuck",before,327,True,4.249,0.421
+"sick at once, acid sensor stuck",now,327,False,7.216,0.657
+"sick at once, pH and acid sensors stuck",before,327,True,4.249,0.405
+"sick at once, pH and acid sensors stuck",now,327,False,7.404,0.34
+"sick at once, pH and acid sensors wrong but not stuck",before,327,True,4.249,0.405
+"sick at once, pH and acid sensors wrong but not stuck",now,327,False,7.034,0.889
+"sick slowly, sensors true",before,327,False,7.143,0.791
+"sick slowly, sensors true",now,327,False,7.143,0.791
+"sick slowly, acid sensor stuck",before,327,True,4.249,0.611
+"sick slowly, acid sensor stuck",now,327,False,7.115,0.805
+"sick slowly, pH and acid sensors stuck",before,327,True,4.249,0.609
+"sick slowly, pH and acid sensors stuck",now,327,False,7.286,0.625
+"sick slowly, pH and acid sensors wrong but not stuck",before,327,True,4.249,0.609
+"sick slowly, pH and acid sensors wrong but not stuck",now,327,True,4.249,0.619
+"sick at once, connection lost",before,327,True,4.249,0.497
+"sick at once, connection lost",now,327,False,7.26,0.764
+"healthy, connection lost",before,327,False,7.446,1.003
+"healthy, connection lost",now,327,False,7.441,0.78
+"healthy, pH and acid sensors stuck",before,327,False,7.447,1.054
+"healthy, pH and acid sensors stuck",now,327,False,7.45,0.918
+"sick at once, sensors true",before,328,False,7.11,0.749
+"sick at once, sensors true",now,328,False,7.129,0.74
+"sick at once, acid sensor stuck",before,328,True,4.249,0.403
+"sick at once, acid sensor stuck",now,328,False,7.15,0.631
+"sick at once, pH and acid sensors stuck",before,328,True,4.249,0.394
+"sick at once, pH and acid sensors stuck",now,328,False,7.334,0.349
+"sick at once, pH and acid sensors wrong but not stuck",before,328,True,4.249,0.395
+"sick at once, pH and acid sensors wrong but not stuck",now,328,False,6.991,0.885
+"sick slowly, sensors true",before,328,False,7.091,0.836
+"sick slowly, sensors true",now,328,False,7.091,0.836
+"sick slowly, acid sensor stuck",before,328,True,4.249,0.625
+"sick slowly, acid sensor stuck",now,328,False,7.019,0.809
+"sick slowly, pH and acid sensors stuck",before,328,True,4.249,0.624
+"sick slowly, pH and acid sensors stuck",now,328,False,7.194,0.645
+"sick slowly, pH and acid sensors wrong but not stuck",before,328,True,4.249,0.624
+"sick slowly, pH and acid sensors wrong but not stuck",now,328,True,4.249,0.633
+"sick at once, connection lost",before,328,True,4.249,0.455
+"sick at once, connection lost",now,328,False,7.151,0.747
+"healthy, connection lost",before,328,False,7.379,1.011
+"healthy, connection lost",now,328,False,7.369,0.783
+"healthy, pH and acid sensors stuck",before,328,False,7.377,1.082
+"healthy, pH and acid sensors stuck",now,328,False,7.382,0.948
+"sick at once, sensors true",before,329,False,7.163,0.777
+"sick at once, sensors true",now,329,False,7.205,0.728
+"sick at once, acid sensor stuck",before,329,True,4.249,0.401
+"sick at once, acid sensor stuck",now,329,False,7.161,0.673
+"sick at once, pH and acid sensors stuck",before,329,True,4.249,0.398
+"sick at once, pH and acid sensors stuck",now,329,False,7.415,0.328
+"sick at once, pH and acid sensors wrong but not stuck",before,329,True,4.249,0.398
+"sick at once, pH and acid sensors wrong but not stuck",now,329,True,4.249,0.46
+"sick slowly, sensors true",before,329,False,7.216,0.842
+"sick slowly, sensors true",now,329,False,7.216,0.842
+"sick slowly, acid sensor stuck",before,329,True,4.249,0.646
+"sick slowly, acid sensor stuck",now,329,False,7.229,0.749
+"sick slowly, pH and acid sensors stuck",before,329,True,4.249,0.643
+"sick slowly, pH and acid sensors stuck",now,329,False,7.306,0.564
+"sick slowly, pH and acid sensors wrong but not stuck",before,329,True,4.249,0.643
+"sick slowly, pH and acid sensors wrong but not stuck",now,329,True,4.249,0.667
+"sick at once, connection lost",before,329,True,4.249,0.451
+"sick at once, connection lost",now,329,False,7.245,0.783
+"healthy, connection lost",before,329,False,7.462,1.031
+"healthy, connection lost",now,329,False,7.456,0.805
+"healthy, pH and acid sensors stuck",before,329,False,7.456,1.091
+"healthy, pH and acid sensors stuck",now,329,False,7.463,0.917

@@ -1,0 +1,22 @@
+Hellmann, gas relative to the mean of the 3 days before (feed kg, coverage of minutes)
+2022-07-05 feed [0.41, 0.21, 0.41] gas x [1.27, 1.16, 1.39] CH4 pts [-1.1, 1.6, -0.8] cover [0.55, 0.6, 0.54]
+2022-07-07 feed [0.41, 0.21, 0.21] gas x [1.22, 1.08, 0.93] CH4 pts [-1.1, 1.6, -0.2] cover [0.54, 0.64, 0.66]
+2022-07-12 feed [0.42, 0.21, 0.41] gas x [1.27, 1.14, 1.35] CH4 pts [-0.7, 2.0, -0.3] cover [0.57, 0.6, 0.59]
+2022-07-14 feed [0.41, 0.21, 0.21] gas x [1.19, 0.99, 0.9] CH4 pts [-0.7, 1.6, -0.4] cover [0.59, 0.64, 0.65]
+2022-07-19 feed [0.64, 0.0, 0.21] gas x [1.42, 0.85, 0.91] CH4 pts [-1.1, 5.3, 1.5] cover [0.49, 0.61, 0.64]
+2022-07-26 feed [0.64, 0.0, 0.21] gas x [1.55, 0.94, 0.93] CH4 pts [-2.0, 5.4, 1.1] cover [0.51, 0.65, 0.68]
+
+SEMPRE-BIO, relative to 22-25 March
+date     2023-03-24  2023-03-25  2023-03-26  2023-03-27  2023-03-28  2023-03-29  2023-03-30  2023-03-31  2023-04-01  2023-04-02  2023-04-03  2023-04-04
+feed x         1.03        1.02        0.45        0.48         0.5        0.55        0.62        0.68        0.82        0.87        0.96        1.02
+gas x          1.11        1.01        0.88        0.88         0.9        0.88        0.91        1.01        1.11        1.04        1.13        1.03
+CH4 pts        2.10       -5.60       -7.40        0.50        -4.0       -1.60       -0.60       -0.20       -1.00        7.10        3.30        4.10
+
+Simulated digester, gas relative to constant feed (methane share is fixed at 57 % in it)
+double one day     gas x [1.28, 1.44, 1.2, 1.07, 1.02, 1.01, 1.0, 1.0, 1.0]
+triple, then none  gas x [1.5, 1.55, 0.96, 0.96, 0.99, 0.99, 1.0, 1.0, 1.0]
+cut to 44 %        gas x [0.82, 0.56, 0.46, 0.44, 0.43, 0.43, 0.43, 0.43, 0.42]
+feed x1.5: gas after 60 days x1.52, pH 7.39, acid ratio 0.09
+feed x2: gas after 60 days x2.02, pH 7.39, acid ratio 0.10
+feed x3: gas after 60 days x3.00, pH 7.37, acid ratio 0.15
+feed x5: gas after 60 days x4.82, pH 7.31, acid ratio 0.28

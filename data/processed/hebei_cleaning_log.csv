@@ -1,0 +1,4 @@
+date,column,old,new,reason
+,tac_mg_l,all values,dropped,2022 values repeated in 2023
+,temperature_c,all values,dropped,2022 values repeated in 2023
+,vfa_mg_l,all values,dropped,2022 values repeated in 2023

@@ -1,0 +1,961 @@
+plant,situation,controller,error_pct,days_within_10_pct,lowest_ph,days_ph_below_6_5,highest_acids_mg_l,crashed,tonnes_day,gas_m3_day,largest_day_change_pct,largest_week_rise_pct
+300,normal,controller,7.094,81.416,7.381,0,782.94,False,56.799,8296.756,11.982,12.739
+300,normal,controller without safety rules,7.132,81.416,7.381,0,782.206,False,56.801,8297.057,11.982,12.745
+300,normal,simple rule,6.435,84.071,7.382,0,778.256,False,55.713,8131.793,13.165,12.077
+300,normal,constant feed,11.444,37.168,7.383,0,753.468,False,56.029,7885.614,0.0,0.0
+300,greedy target,controller,23.895,2.655,7.373,0,944.673,False,98.405,14634.864,14.393,14.897
+300,greedy target,controller without safety rules,23.895,2.655,7.373,0,944.673,False,98.405,14634.864,14.393,14.897
+300,greedy target,simple rule,23.519,5.31,7.373,0,944.673,False,98.87,14706.58,14.393,14.897
+300,greedy target,constant feed,59.567,0.0,7.383,0,753.468,False,56.029,7885.614,0.0,0.0
+300,changing deliveries,controller,8.404,68.142,7.371,0,978.381,False,56.753,7975.114,11.997,13.612
+300,changing deliveries,controller without safety rules,8.37,69.027,7.371,0,976.318,False,56.739,7972.802,11.997,13.612
+300,changing deliveries,simple rule,10.478,61.062,7.368,0,1031.169,False,56.077,7881.117,13.28,13.61
+300,changing deliveries,constant feed,13.443,38.053,7.376,0,876.871,False,56.029,7975.481,0.0,0.0
+300,strong feed,controller,15.583,34.513,7.37,0,987.442,False,45.1,8923.909,11.982,3.165
+300,strong feed,controller without safety rules,15.56,33.628,7.37,0,987.729,False,45.09,8921.667,11.982,3.198
+300,strong feed,simple rule,9.073,78.761,7.37,0,988.357,False,42.299,8263.865,13.165,5.426
+300,strong feed,constant feed,46.242,30.973,7.368,0,1027.507,False,56.029,11216.205,0.0,0.0
+300,sick bacteria,controller,7.537,76.991,7.218,0,3339.339,False,54.162,7748.182,11.982,12.971
+300,sick bacteria,controller without safety rules,8.114,69.912,7.154,0,4106.467,False,55.368,7914.834,11.982,13.306
+300,sick bacteria,simple rule,7.036,84.956,7.206,0,3482.651,False,54.024,7723.742,13.165,6.646
+300,sick bacteria,constant feed,7.213,78.761,7.215,0,3378.44,False,56.029,7759.522,0.0,0.0
+300,bacteria badly hurt,controller,26.513,38.053,7.142,0,4235.542,False,43.152,5958.149,inf,13.782
+300,bacteria badly hurt,controller without safety rules,63.381,29.204,4.249,69,67246.757,True,81.04,3044.845,11.982,13.715
+300,bacteria badly hurt,simple rule,32.665,29.204,7.096,0,4704.62,False,39.751,5446.529,inf,13.785
+300,bacteria badly hurt,constant feed,62.086,29.204,4.249,66,33996.795,True,56.029,3085.988,0.0,0.0
+300,heater failure,controller,5.227,84.071,7.294,0,1232.208,False,54.234,7829.055,11.982,7.695
+300,heater failure,controller without safety rules,6.208,80.531,7.284,0,1405.487,False,55.014,7946.488,11.982,9.612
+300,heater failure,simple rule,5.391,87.611,7.294,0,1229.74,False,53.229,7677.313,13.165,5.219
+300,heater failure,constant feed,5.428,84.071,7.293,0,1243.416,False,56.029,7831.354,0.0,0.0
+300,sensors fail,controller,6.593,77.876,7.38,0,807.089,False,59.359,8666.929,11.982,12.159
+300,sensors fail,controller without safety rules,5.479,86.726,7.381,0,795.931,False,60.218,8800.401,11.982,9.625
+300,sensors fail,simple rule,4.603,92.035,7.381,0,791.832,False,59.85,8748.569,13.165,10.594
+300,sensors fail,constant feed,11.745,32.743,7.383,0,753.468,False,56.029,7885.614,0.0,0.0
+301,normal,controller,7.678,68.142,7.299,0,816.045,False,54.031,6462.399,10.641,12.616
+301,normal,controller without safety rules,7.716,69.027,7.3,0,814.391,False,54.032,6462.523,10.641,12.625
+301,normal,simple rule,6.101,75.221,7.299,0,820.234,False,56.043,6711.866,13.77,12.824
+301,normal,constant feed,10.762,45.133,7.304,0,739.464,False,56.029,6530.647,0.0,0.0
+301,greedy target,controller,25.099,0.0,7.291,0,941.806,False,98.405,12033.311,14.393,14.897
+301,greedy target,controller without safety rules,25.099,0.0,7.291,0,941.806,False,98.405,12033.311,14.393,14.897
+301,greedy target,simple rule,24.732,0.0,7.291,0,941.806,False,98.87,12091.824,14.393,14.897
+301,greedy target,constant feed,59.885,0.0,7.304,0,739.464,False,56.029,6530.647,0.0,0.0
+301,changing deliveries,controller,10.415,58.407,7.296,0,868.134,False,52.747,6321.868,10.919,13.648
+301,changing deliveries,controller without safety rules,10.426,57.522,7.296,0,869.089,False,52.738,6320.626,10.903,13.645
+301,changing deliveries,simple rule,13.065,42.478,7.291,0,939.462,False,54.487,6553.616,13.819,13.623
+301,changing deliveries,constant feed,17.44,27.434,7.289,0,975.933,False,56.029,6878.033,0.0,0.0
+301,strong feed,controller,11.086,64.602,7.291,0,940.211,False,42.901,6982.203,10.641,10.096
+301,strong feed,controller without safety rules,11.002,64.602,7.292,0,937.48,False,42.876,6977.311,10.641,10.204
+301,strong feed,simple rule,9.786,69.027,7.291,0,941.278,False,42.612,6878.258,13.77,8.907
+301,strong feed,constant feed,43.594,30.973,7.285,0,1031.647,False,56.029,9263.321,0.0,0.0
+301,sick bacteria,controller,9.832,54.867,7.114,0,3157.07,False,50.79,5945.915,15.0,12.592
+301,sick bacteria,controller without safety rules,9.438,64.602,7.014,0,4063.498,False,52.705,6167.432,10.641,13.376
+301,sick bacteria,simple rule,7.875,61.947,7.134,0,2956.423,False,52.311,6135.141,15.777,13.459
+301,sick bacteria,constant feed,6.827,79.646,7.091,0,3390.276,False,56.029,6419.962,0.0,0.0
+301,bacteria badly hurt,controller,35.506,26.549,7.043,0,3825.734,False,38.324,4303.762,inf,13.685
+301,bacteria badly hurt,controller without safety rules,65.589,26.549,4.249,71,56936.778,True,75.239,2322.737,10.641,13.608
+301,bacteria badly hurt,simple rule,34.354,30.088,7.042,0,3831.046,False,39.026,4400.403,inf,13.684
+301,bacteria badly hurt,constant feed,63.491,30.088,4.249,69,31396.131,True,56.029,2503.321,0.0,0.0
+301,heater failure,controller,7.583,71.681,7.212,0,1200.584,False,51.904,6143.637,10.641,10.702
+301,heater failure,controller without safety rules,8.012,66.372,7.204,0,1313.236,False,52.333,6197.868,10.641,12.187
+301,heater failure,simple rule,5.768,76.106,7.212,0,1197.892,False,53.802,6379.098,13.77,11.171
+301,heater failure,constant feed,4.848,86.726,7.212,0,1197.01,False,56.029,6482.927,0.0,0.0
+301,sensors fail,controller,10.16,53.097,7.296,0,871.785,False,56.587,6769.131,10.641,8.894
+301,sensors fail,controller without safety rules,8.857,58.407,7.297,0,850.9,False,57.294,6859.193,10.641,8.246
+301,sensors fail,simple rule,4.929,84.071,7.299,0,819.579,False,60.613,7277.161,13.77,10.414
+301,sensors fail,constant feed,12.718,29.204,7.304,0,739.464,False,56.029,6530.647,0.0,0.0
+302,normal,controller,6.111,81.416,7.42,0,849.64,False,56.607,7411.486,10.538,12.602
+302,normal,controller without safety rules,6.117,81.416,7.42,0,850.302,False,56.591,7409.343,10.538,12.549
+302,normal,simple rule,5.315,81.416,7.42,0,843.409,False,57.257,7496.388,13.594,11.548
+302,normal,constant feed,11.235,46.018,7.425,0,738.674,False,56.029,7194.174,0.0,0.0
+302,greedy target,controller,26.257,0.0,7.418,0,893.331,False,98.405,13136.197,14.393,14.897
+302,greedy target,controller without safety rules,26.257,0.0,7.418,0,893.331,False,98.405,13136.197,14.393,14.897
+302,greedy target,simple rule,25.894,0.0,7.418,0,895.373,False,98.87,13200.397,14.393,14.897
+302,greedy target,constant feed,60.166,0.0,7.425,0,738.674,False,56.029,7194.174,0.0,0.0
+302,changing deliveries,controller,7.306,76.991,7.423,0,782.93,False,51.913,7408.059,10.802,10.065
+302,changing deliveries,controller without safety rules,7.329,76.991,7.423,0,783.251,False,51.898,7405.988,10.802,9.979
+302,changing deliveries,simple rule,7.102,76.106,7.424,0,761.445,False,51.236,7301.235,13.719,12.297
+302,changing deliveries,constant feed,13.672,46.903,7.42,0,844.302,False,56.029,8087.604,0.0,0.0
+302,strong feed,controller,15.118,52.212,7.408,0,1086.472,False,45.345,8110.071,10.538,6.503
+302,strong feed,controller without safety rules,15.048,52.212,7.408,0,1084.611,False,45.321,8104.704,10.538,6.573
+302,strong feed,simple rule,11.51,76.991,7.409,0,1073.497,False,44.222,7831.031,13.594,5.165
+302,strong feed,constant feed,44.238,31.858,7.408,0,1082.546,False,56.029,10239.819,0.0,0.0
+302,sick bacteria,controller,7.604,75.221,7.268,0,3479.162,False,54.406,6956.512,10.538,13.16
+302,sick bacteria,controller without safety rules,8.156,67.257,7.206,0,4312.361,False,55.227,7058.048,10.538,13.545
+302,sick bacteria,simple rule,5.845,81.416,7.253,0,3691.229,False,55.835,7147.855,14.851,9.662
+302,sick bacteria,constant feed,6.924,80.531,7.279,0,3316.045,False,56.029,7062.482,0.0,0.0
+302,bacteria badly hurt,controller,31.031,30.973,7.169,0,4752.697,False,41.709,5096.705,inf,13.777
+302,bacteria badly hurt,controller without safety rules,63.87,29.204,4.249,68,58447.779,True,81.82,2696.189,10.538,13.653
+302,bacteria badly hurt,simple rule,31.307,29.204,7.167,0,4771.425,False,41.712,5092.735,inf,13.776
+302,bacteria badly hurt,constant feed,61.187,29.204,4.249,62,29513.278,True,56.029,2923.335,0.0,0.0
+302,heater failure,controller,5.098,87.611,7.338,0,1236.489,False,54.99,7115.899,10.538,9.586
+302,heater failure,controller without safety rules,4.956,88.496,7.337,0,1246.733,False,54.832,7093.624,10.538,9.973
+302,heater failure,simple rule,3.967,90.265,7.337,0,1240.311,False,55.682,7206.876,13.594,8.169
+302,heater failure,constant feed,4.528,91.15,7.34,0,1193.611,False,56.029,7137.202,0.0,0.0
+302,sensors fail,controller,6.089,81.416,7.422,0,804.159,False,59.702,7814.626,10.538,8.999
+302,sensors fail,controller without safety rules,4.567,93.805,7.423,0,791.325,False,60.512,7929.794,10.538,8.245
+302,sensors fail,simple rule,3.37,94.69,7.42,0,835.643,False,61.799,8107.428,13.594,11.349
+302,sensors fail,constant feed,13.192,29.204,7.425,0,738.674,False,56.029,7194.174,0.0,0.0
+303,normal,controller,6.918,85.841,7.373,0,797.198,False,57.828,8511.728,11.394,13.595
+303,normal,controller without safety rules,6.944,85.841,7.373,0,797.115,False,57.8,8507.422,11.394,13.612
+303,normal,simple rule,5.905,84.956,7.373,0,786.984,False,56.601,8320.672,13.212,12.94
+303,normal,constant feed,10.795,45.133,7.376,0,726.446,False,56.029,8016.782,0.0,0.0
+303,greedy target,controller,25.821,0.0,7.362,0,988.372,False,98.405,14683.412,14.393,14.897
+303,greedy target,controller without safety rules,25.821,0.0,7.362,0,988.372,False,98.405,14683.412,14.393,14.897
+303,greedy target,simple rule,25.462,0.0,7.362,0,988.372,False,98.87,14754.158,14.393,14.897
+303,greedy target,constant feed,60.016,0.0,7.376,0,726.446,False,56.029,8016.782,0.0,0.0
+303,changing deliveries,controller,6.993,76.991,7.369,0,854.743,False,54.896,8369.588,11.409,13.539
+303,changing deliveries,controller without safety rules,6.978,76.991,7.369,0,854.797,False,54.876,8366.297,11.409,13.538
+303,changing deliveries,simple rule,6.912,76.991,7.367,0,898.576,False,53.16,8101.866,13.358,13.138
+303,changing deliveries,constant feed,12.274,37.168,7.372,0,814.062,False,56.029,8619.999,0.0,0.0
+303,strong feed,controller,15.238,38.053,7.36,0,1025.037,False,45.732,9169.102,11.394,7.648
+303,strong feed,controller without safety rules,15.213,38.053,7.36,0,1025.844,False,45.717,9166.365,11.394,7.651
+303,strong feed,simple rule,7.5,83.186,7.361,0,1010.301,False,42.653,8442.781,13.212,6.262
+303,strong feed,constant feed,42.259,30.973,7.357,0,1085.085,False,56.029,11328.795,0.0,0.0
+303,sick bacteria,controller,7.654,69.912,7.227,0,3071.467,False,54.583,7920.843,11.394,13.107
+303,sick bacteria,controller without safety rules,7.061,79.646,7.184,0,3602.748,False,56.146,8139.054,11.394,13.342
+303,sick bacteria,simple rule,6.89,71.681,7.223,0,3115.95,False,53.913,7808.588,13.212,11.898
+303,sick bacteria,constant feed,5.909,82.301,7.225,0,3092.456,False,56.029,7919.771,0.0,0.0
+303,bacteria badly hurt,controller,30.299,33.628,7.097,0,4547.25,False,41.424,5856.534,inf,14.863
+303,bacteria badly hurt,controller without safety rules,64.629,29.204,4.249,71,84073.953,True,80.514,3056.199,11.394,13.71
+303,bacteria badly hurt,simple rule,29.383,33.628,7.069,0,4814.712,False,41.513,5856.397,inf,14.637
+303,bacteria badly hurt,constant feed,62.725,30.088,4.249,68,42730.217,True,56.029,3156.85,0.0,0.0
+303,heater failure,controller,5.243,92.035,7.291,0,1131.299,False,55.007,8038.63,11.394,8.047
+303,heater failure,controller without safety rules,5.638,87.611,7.282,0,1293.731,False,55.946,8173.344,11.394,8.183
+303,heater failure,simple rule,4.724,90.265,7.291,0,1130.39,False,53.952,7872.286,13.212,7.577
+303,heater failure,constant feed,4.164,93.805,7.291,0,1132.448,False,56.029,7975.081,0.0,0.0
+303,sensors fail,controller,8.351,67.257,7.372,0,803.356,False,59.523,8761.49,11.394,13.229
+303,sensors fail,controller without safety rules,7.132,69.912,7.372,0,811.062,False,60.427,8900.35,11.394,12.361
+303,sensors fail,simple rule,4.924,85.841,7.374,0,777.776,False,61.006,8985.651,13.212,10.897
+303,sensors fail,constant feed,13.372,30.973,7.376,0,726.446,False,56.029,8016.782,0.0,0.0
+304,normal,controller,6.706,78.761,7.313,0,810.292,False,57.815,8720.194,12.397,12.295
+304,normal,controller without safety rules,6.682,80.531,7.313,0,810.81,False,57.817,8720.588,12.397,12.294
+304,normal,simple rule,5.551,84.071,7.314,0,792.366,False,56.288,8477.464,13.524,11.426
+304,normal,constant feed,10.438,47.788,7.317,0,753.656,False,56.029,8064.334,0.0,0.0
+304,greedy target,controller,24.606,0.0,7.304,0,958.039,False,98.405,15089.837,14.393,14.897
+304,greedy target,controller without safety rules,24.606,0.0,7.304,0,958.039,False,98.405,15089.837,14.393,14.897
+304,greedy target,simple rule,24.238,0.0,7.304,0,960.237,False,98.87,15163.093,14.393,14.897
+304,greedy target,constant feed,60.215,0.0,7.317,0,753.656,False,56.029,8064.334,0.0,0.0
+304,changing deliveries,controller,8.607,57.522,7.308,0,894.09,False,58.194,8406.496,12.198,13.466
+304,changing deliveries,controller without safety rules,8.601,58.407,7.308,0,893.621,False,58.198,8407.018,12.198,13.465
+304,changing deliveries,simple rule,9.182,58.407,7.304,0,948.459,False,56.817,8202.897,13.703,13.059
+304,changing deliveries,constant feed,12.234,43.363,7.309,0,871.489,False,56.029,8190.462,0.0,0.0
+304,strong feed,controller,18.201,25.664,7.3,0,1024.02,False,46.265,9500.359,12.397,6.74
+304,strong feed,controller without safety rules,18.225,26.549,7.299,0,1024.996,False,46.274,9502.384,12.397,6.774
+304,strong feed,simple rule,9.664,78.761,7.301,0,993.095,False,43.03,8723.18,13.524,3.947
+304,strong feed,constant feed,42.953,30.973,7.297,0,1061.966,False,56.029,11434.746,0.0,0.0
+304,sick bacteria,controller,6.087,80.531,7.135,0,3156.069,False,55.087,8159.486,14.968,12.023
+304,sick bacteria,controller without safety rules,7.07,67.257,7.055,0,3926.029,False,56.291,8335.504,12.397,12.828
+304,sick bacteria,simple rule,6.097,82.301,7.136,0,3135.238,False,53.833,7961.552,15.16,12.306
+304,sick bacteria,constant feed,5.349,84.071,7.116,0,3343.957,False,56.029,7944.343,0.0,0.0
+304,bacteria badly hurt,controller,33.315,25.664,7.075,0,3744.549,False,40.07,5712.453,inf,13.713
+304,bacteria badly hurt,controller without safety rules,65.46,25.664,4.249,72,72805.053,True,82.26,3078.205,12.397,13.666
+304,bacteria badly hurt,simple rule,34.255,30.088,7.062,0,3863.599,False,39.04,5566.46,inf,14.84
+304,bacteria badly hurt,constant feed,64.304,30.088,4.249,70,36187.078,True,56.029,3036.562,0.0,0.0
+304,heater failure,controller,5.075,86.726,7.224,0,1223.72,False,55.851,8345.676,12.397,10.337
+304,heater failure,controller without safety rules,5.397,87.611,7.22,0,1283.226,False,55.935,8358.233,12.397,11.564
+304,heater failure,simple rule,4.133,98.23,7.225,0,1208.176,False,54.299,8099.333,13.524,8.104
+304,heater failure,constant feed,3.661,95.575,7.225,0,1199.438,False,56.029,8012.76,0.0,0.0
+304,sensors fail,controller,6.005,86.726,7.314,0,799.497,False,60.935,9184.535,12.397,12.779
+304,sensors fail,controller without safety rules,4.535,92.92,7.314,0,789.872,False,61.897,9338.861,12.397,10.032
+304,sensors fail,simple rule,3.431,94.69,7.315,0,785.186,False,60.79,9166.314,13.524,10.487
+304,sensors fail,constant feed,13.352,29.204,7.317,0,753.656,False,56.029,8064.334,0.0,0.0
+305,normal,controller,8.998,68.142,7.458,0,845.646,False,59.253,9282.489,13.582,13.427
+305,normal,controller without safety rules,8.9,68.142,7.458,0,847.172,False,59.167,9268.68,13.582,13.486
+305,normal,simple rule,6.937,77.876,7.459,0,822.792,False,56.824,8886.557,13.992,12.804
+305,normal,constant feed,9.81,57.522,7.464,0,712.4,False,56.029,8404.59,0.0,0.0
+305,greedy target,controller,25.606,0.0,7.454,0,935.557,False,98.405,15608.166,14.393,14.897
+305,greedy target,controller without safety rules,25.606,0.0,7.454,0,935.557,False,98.405,15608.166,14.393,14.897
+305,greedy target,simple rule,25.247,0.0,7.454,0,935.557,False,98.87,15683.025,14.393,14.897
+305,greedy target,constant feed,60.498,0.0,7.464,0,712.4,False,56.029,8404.59,0.0,0.0
+305,changing deliveries,controller,9.607,61.062,7.453,0,967.034,False,62.1,8854.675,13.376,13.596
+305,changing deliveries,controller without safety rules,9.535,62.832,7.453,0,964.92,False,61.953,8833.255,13.376,13.595
+305,changing deliveries,simple rule,10.672,61.947,7.451,0,1001.887,False,60.513,8625.423,14.036,13.666
+305,changing deliveries,constant feed,12.335,63.717,7.453,0,968.462,False,56.029,8087.64,0.0,0.0
+305,strong feed,controller,18.791,31.858,7.452,0,981.635,False,47.173,10059.82,13.582,7.89
+305,strong feed,controller without safety rules,18.567,32.743,7.452,0,980.523,False,47.089,10040.91,13.582,7.668
+305,strong feed,simple rule,9.35,76.991,7.453,0,961.564,False,43.06,9083.155,13.992,5.628
+305,strong feed,constant feed,40.968,30.973,7.448,0,1065.635,False,56.029,11880.523,0.0,0.0
+305,sick bacteria,controller,6.06,79.646,7.33,0,3324.355,False,56.783,8731.596,13.582,9.737
+305,sick bacteria,controller without safety rules,7.18,73.451,7.278,0,4146.824,False,57.451,8836.572,13.582,12.461
+305,sick bacteria,simple rule,5.286,83.186,7.319,0,3512.695,False,55.097,8456.921,13.992,7.854
+305,sick bacteria,constant feed,5.243,80.531,7.339,0,3174.942,False,56.029,8281.633,0.0,0.0
+305,bacteria badly hurt,controller,27.486,34.513,7.253,0,4512.565,False,44.13,6570.216,18.114,14.822
+305,bacteria badly hurt,controller without safety rules,62.599,27.434,4.249,67,69451.717,True,82.069,3529.232,13.582,13.69
+305,bacteria badly hurt,simple rule,26.432,38.053,7.191,0,5307.799,False,43.573,6471.642,inf,13.868
+305,bacteria badly hurt,constant feed,59.239,30.088,4.249,62,34322.409,True,56.029,3621.32,0.0,0.0
+305,heater failure,controller,5.206,86.726,7.381,0,1163.302,False,56.872,8816.864,13.582,7.362
+305,heater failure,controller without safety rules,5.907,82.301,7.376,0,1264.083,False,57.08,8853.503,13.582,9.871
+305,heater failure,simple rule,4.042,93.805,7.382,0,1144.863,False,54.559,8442.21,13.992,5.913
+305,heater failure,constant feed,3.679,92.035,7.382,0,1143.504,False,56.029,8350.162,0.0,0.0
+305,sensors fail,controller,7.726,71.681,7.459,0,831.305,False,61.594,9617.443,13.582,13.294
+305,sensors fail,controller without safety rules,6.383,80.531,7.459,0,829.553,False,62.534,9773.188,13.582,12.832
+305,sensors fail,simple rule,4.878,85.841,7.46,0,797.071,False,60.818,9498.77,13.992,10.55
+305,sensors fail,constant feed,14.146,29.204,7.464,0,712.4,False,56.029,8404.59,0.0,0.0
+306,normal,controller,6.064,78.761,7.466,0,844.787,False,56.969,8274.371,12.57,13.171
+306,normal,controller without safety rules,6.036,79.646,7.466,0,844.37,False,56.848,8256.654,12.59,13.17
+306,normal,simple rule,5.545,79.646,7.467,0,822.803,False,55.743,8092.28,13.764,12.384
+306,normal,constant feed,10.031,48.673,7.469,0,779.622,False,56.029,7825.948,0.0,0.0
+306,greedy target,controller,24.893,0.0,7.463,0,910.58,False,98.405,14520.186,14.393,14.897
+306,greedy target,controller without safety rules,24.893,0.0,7.463,0,910.58,False,98.405,14520.186,14.393,14.897
+306,greedy target,simple rule,24.529,0.0,7.463,0,910.58,False,98.87,14590.268,14.393,14.897
+306,greedy target,constant feed,60.034,0.0,7.469,0,779.622,False,56.029,7825.948,0.0,0.0
+306,changing deliveries,controller,13.842,37.168,7.463,0,908.983,False,58.809,7964.711,12.585,13.622
+306,changing deliveries,controller without safety rules,13.73,37.168,7.463,0,908.267,False,58.778,7959.152,12.393,13.62
+306,changing deliveries,simple rule,14.847,38.938,7.46,0,980.285,False,59.025,8003.217,13.564,13.558
+306,changing deliveries,constant feed,19.381,25.664,7.459,0,990.102,False,56.029,7770.458,0.0,0.0
+306,strong feed,controller,15.023,39.823,7.456,0,1076.913,False,45.372,8964.206,12.57,5.941
+306,strong feed,controller without safety rules,14.857,41.593,7.456,0,1078.785,False,45.293,8948.635,12.59,5.94
+306,strong feed,simple rule,9.138,77.876,7.457,0,1051.783,False,42.51,8308.662,13.764,3.865
+306,strong feed,constant feed,43.098,30.973,7.454,0,1114.974,False,56.029,11076.693,0.0,0.0
+306,sick bacteria,controller,5.092,77.876,7.338,0,3361.256,False,54.708,7835.397,12.57,11.194
+306,sick bacteria,controller without safety rules,5.767,76.106,7.306,0,3889.381,False,55.276,7919.156,12.59,10.976
+306,sick bacteria,simple rule,4.851,80.531,7.336,0,3402.225,False,54.088,7743.179,13.764,10.676
+306,sick bacteria,constant feed,4.367,87.611,7.34,0,3340.938,False,56.029,7730.765,0.0,0.0
+306,bacteria badly hurt,controller,27.379,32.743,7.231,0,4972.288,False,42.423,5890.053,14.966,13.801
+306,bacteria badly hurt,controller without safety rules,62.729,30.088,4.249,69,88490.574,True,80.859,3080.442,12.59,13.69
+306,bacteria badly hurt,simple rule,27.351,32.743,7.215,0,5189.796,False,42.038,5846.232,inf,14.978
+306,bacteria badly hurt,constant feed,60.773,30.088,4.249,65,44309.843,True,56.029,3174.097,0.0,0.0
+306,heater failure,controller,3.908,94.69,7.385,0,1238.968,False,54.883,7913.851,12.57,8.184
+306,heater failure,controller without safety rules,4.262,89.381,7.383,0,1295.665,False,54.977,7929.741,12.59,8.881
+306,heater failure,simple rule,3.87,98.23,7.386,0,1229.518,False,53.736,7743.904,13.764,7.262
+306,heater failure,constant feed,3.354,100.0,7.386,0,1234.504,False,56.029,7784.954,0.0,0.0
+306,sensors fail,controller,6.992,64.602,7.465,0,854.866,False,59.418,8624.686,12.57,13.334
+306,sensors fail,controller without safety rules,5.284,82.301,7.466,0,835.205,False,60.25,8752.951,12.59,11.771
+306,sensors fail,simple rule,4.31,92.035,7.467,0,814.127,False,60.027,8726.029,13.764,10.711
+306,sensors fail,constant feed,12.675,29.204,7.469,0,779.622,False,56.029,7825.948,0.0,0.0
+307,normal,controller,8.106,69.027,7.4,0,814.777,False,56.9,9503.601,12.312,13.395
+307,normal,controller without safety rules,8.09,69.027,7.4,0,814.824,False,56.882,9500.539,12.312,13.395
+307,normal,simple rule,5.936,81.416,7.401,0,810.824,False,54.131,9030.364,14.969,13.129
+307,normal,constant feed,12.437,39.823,7.404,0,743.714,False,56.029,8752.182,0.0,0.0
+307,greedy target,controller,22.251,9.735,7.393,0,959.361,False,98.405,16698.559,14.393,14.897
+307,greedy target,controller without safety rules,22.251,9.735,7.393,0,959.361,False,98.405,16698.559,14.393,14.897
+307,greedy target,simple rule,21.873,10.619,7.393,0,961.49,False,98.87,16779.044,14.393,14.897
+307,greedy target,constant feed,59.859,0.0,7.404,0,743.714,False,56.029,8752.182,0.0,0.0
+307,changing deliveries,controller,10.686,46.903,7.396,0,902.157,False,59.664,9097.915,12.113,13.536
+307,changing deliveries,controller without safety rules,10.695,46.018,7.396,0,900.863,False,59.648,9095.223,12.113,13.536
+307,changing deliveries,simple rule,10.317,47.788,7.393,0,948.313,False,57.117,8689.778,15.213,13.3
+307,changing deliveries,constant feed,14.665,41.593,7.392,0,968.954,False,56.029,8703.564,0.0,0.0
+307,strong feed,controller,20.784,23.894,7.391,0,988.05,False,45.733,10448.801,12.312,6.66
+307,strong feed,controller without safety rules,20.778,23.894,7.391,0,988.128,False,45.727,10447.716,12.312,6.767
+307,strong feed,simple rule,9.023,82.301,7.393,0,960.954,False,40.867,9203.076,14.969,4.958
+307,strong feed,constant feed,42.964,30.973,7.391,0,1003.305,False,56.029,12356.116,0.0,0.0
+307,sick bacteria,controller,7.318,69.027,7.256,0,3215.39,False,54.45,8977.027,12.312,12.018
+307,sick bacteria,controller without safety rules,8.558,57.522,7.207,0,3878.09,False,55.521,9144.076,12.312,12.381
+307,sick bacteria,simple rule,6.794,80.531,7.254,0,3250.938,False,52.145,8578.482,14.969,10.172
+307,sick bacteria,constant feed,6.696,76.991,7.263,0,3121.825,False,56.029,8637.569,0.0,0.0
+307,bacteria badly hurt,controller,27.345,34.513,7.142,0,4625.043,False,41.882,6752.626,inf,14.438
+307,bacteria badly hurt,controller without safety rules,64.277,23.894,4.249,70,79476.855,True,81.301,3509.482,12.312,13.658
+307,bacteria badly hurt,simple rule,28.778,36.283,7.142,0,4629.319,False,40.112,6423.091,inf,14.526
+307,bacteria badly hurt,constant feed,61.365,30.088,4.249,65,38335.024,True,56.029,3603.25,0.0,0.0
+307,heater failure,controller,6.138,72.566,7.322,0,1119.213,False,54.617,9072.669,12.312,10.517
+307,heater failure,controller without safety rules,6.989,69.027,7.316,0,1233.68,False,55.198,9167.528,12.312,11.82
+307,heater failure,simple rule,5.328,91.15,7.323,0,1099.334,False,51.635,8563.901,14.969,7.203
+307,heater failure,constant feed,4.79,88.496,7.324,0,1084.099,False,56.029,8702.22,0.0,0.0
+307,sensors fail,controller,8.375,52.212,7.402,0,789.952,False,59.07,9890.666,12.312,13.229
+307,sensors fail,controller without safety rules,6.935,72.566,7.403,0,763.54,False,60.083,10062.339,12.312,12.885
+307,sensors fail,simple rule,4.811,92.035,7.403,0,761.286,False,58.191,9738.975,14.969,10.244
+307,sensors fail,constant feed,13.316,33.628,7.404,0,743.714,False,56.029,8752.182,0.0,0.0
+308,normal,controller,8.622,76.991,7.453,0,804.255,False,57.471,8892.041,10.981,13.594
+308,normal,controller without safety rules,8.602,76.991,7.453,0,804.961,False,57.394,8879.974,10.997,13.622
+308,normal,simple rule,7.512,77.876,7.453,0,803.635,False,55.79,8616.31,14.637,12.963
+308,normal,constant feed,12.874,31.858,7.456,0,729.573,False,56.029,8337.494,0.0,0.0
+308,greedy target,controller,23.723,0.0,7.446,0,954.583,False,98.405,15417.51,14.393,14.897
+308,greedy target,controller without safety rules,23.723,0.0,7.446,0,954.583,False,98.405,15417.51,14.393,14.897
+308,greedy target,simple rule,23.352,0.0,7.446,0,954.583,False,98.87,15492.05,14.393,14.897
+308,greedy target,constant feed,59.352,0.0,7.456,0,729.573,False,56.029,8337.494,0.0,0.0
+308,changing deliveries,controller,9.388,57.522,7.449,0,877.506,False,54.541,8697.267,10.773,13.602
+308,changing deliveries,controller without safety rules,9.294,57.522,7.449,0,877.76,False,54.458,8683.268,10.789,13.602
+308,changing deliveries,simple rule,9.489,58.407,7.447,0,933.972,False,52.437,8347.986,14.819,13.527
+308,changing deliveries,constant feed,17.756,20.354,7.448,0,894.219,False,56.029,9074.036,0.0,0.0
+308,strong feed,controller,17.588,30.088,7.446,0,939.187,False,45.389,9570.523,10.981,5.73
+308,strong feed,controller without safety rules,17.469,30.088,7.446,0,938.483,False,45.328,9558.361,10.997,5.759
+308,strong feed,simple rule,8.097,78.761,7.446,0,937.393,False,41.701,8669.003,14.637,4.827
+308,strong feed,constant feed,44.838,29.204,7.443,0,1003.466,False,56.029,11790.613,0.0,0.0
+308,sick bacteria,controller,6.7,84.956,7.316,0,3397.657,False,54.648,8303.552,10.981,9.388
+308,sick bacteria,controller without safety rules,7.436,77.876,7.29,0,3801.023,False,55.806,8467.54,10.997,12.991
+308,sick bacteria,simple rule,6.102,84.956,7.312,0,3449.739,False,53.476,8103.874,14.637,6.921
+308,sick bacteria,constant feed,7.117,73.451,7.323,0,3281.717,False,56.029,8218.041,0.0,0.0
+308,bacteria badly hurt,controller,27.565,36.283,7.268,0,4124.625,False,42.55,6263.723,19.059,14.909
+308,bacteria badly hurt,controller without safety rules,61.861,30.088,4.249,66,70480.686,True,80.773,3405.871,10.997,13.732
+308,bacteria badly hurt,simple rule,27.936,35.398,7.185,0,5222.239,False,41.815,6134.291,inf,14.861
+308,bacteria badly hurt,constant feed,58.807,28.319,4.249,59,34832.212,True,56.029,3651.156,0.0,0.0
+308,heater failure,controller,5.444,88.496,7.374,0,1155.059,False,54.429,8344.198,10.981,6.102
+308,heater failure,controller without safety rules,6.374,85.841,7.365,0,1333.75,False,55.438,8498.578,10.997,9.3
+308,heater failure,simple rule,4.776,87.611,7.374,0,1155.523,False,52.747,8068.267,14.637,4.827
+308,heater failure,constant feed,5.241,84.071,7.374,0,1146.473,False,56.029,8285.438,0.0,0.0
+308,sensors fail,controller,8.28,65.487,7.452,0,810.002,False,59.209,9164.518,10.981,13.176
+308,sensors fail,controller without safety rules,7.096,76.106,7.452,0,820.217,False,60.066,9300.673,10.997,11.854
+308,sensors fail,simple rule,4.846,87.611,7.454,0,782.071,False,59.64,9222.487,14.637,10.62
+308,sensors fail,constant feed,12.947,27.434,7.456,0,729.573,False,56.029,8337.494,0.0,0.0
+309,normal,controller,8.381,72.566,7.388,0,836.593,False,55.104,8540.786,12.196,13.403
+309,normal,controller without safety rules,8.347,72.566,7.388,0,835.889,False,55.087,8537.535,12.196,13.405
+309,normal,simple rule,7.231,81.416,7.387,0,850.892,False,53.443,8273.641,14.621,12.175
+309,normal,constant feed,10.97,51.327,7.393,0,747.114,False,56.029,7963.509,0.0,0.0
+309,greedy target,controller,20.914,8.85,7.384,0,909.417,False,98.405,15401.949,14.393,14.897
+309,greedy target,controller without safety rules,20.914,8.85,7.384,0,909.417,False,98.405,15401.949,14.393,14.897
+309,greedy target,simple rule,20.532,10.619,7.384,0,913.523,False,98.87,15475.962,14.393,14.897
+309,greedy target,constant feed,59.712,0.0,7.393,0,747.114,False,56.029,7963.509,0.0,0.0
+309,changing deliveries,controller,10.112,53.097,7.384,0,906.385,False,57.097,8119.395,12.211,13.607
+309,changing deliveries,controller without safety rules,10.112,53.982,7.384,0,906.693,False,57.094,8118.477,11.996,13.607
+309,changing deliveries,simple rule,8.304,64.602,7.386,0,881.836,False,56.196,7965.114,14.928,9.284
+309,changing deliveries,constant feed,11.094,57.522,7.384,0,905.709,False,56.029,8015.043,0.0,0.0
+309,strong feed,controller,18.5,30.088,7.373,0,1112.733,False,43.968,9282.498,12.196,8.046
+309,strong feed,controller without safety rules,18.436,30.088,7.373,0,1111.716,False,43.944,9277.049,12.196,7.938
+309,strong feed,simple rule,10.221,74.336,7.374,0,1108.726,False,40.672,8493.635,14.621,4.673
+309,strong feed,constant feed,43.437,31.858,7.375,0,1084.169,False,56.029,11242.517,0.0,0.0
+309,sick bacteria,controller,6.085,82.301,7.222,0,3468.349,False,52.413,7983.752,12.196,8.8
+309,sick bacteria,controller without safety rules,6.536,76.106,7.201,0,3737.341,False,53.521,8150.735,12.196,12.668
+309,sick bacteria,simple rule,5.635,83.186,7.216,0,3546.552,False,51.351,7810.835,14.621,5.248
+309,sick bacteria,constant feed,5.2,85.841,7.222,0,3460.118,False,56.029,7859.391,0.0,0.0
+309,bacteria badly hurt,controller,32.519,24.779,7.151,0,4315.172,False,38.602,5702.719,inf,13.787
+309,bacteria badly hurt,controller without safety rules,65.439,23.894,4.249,71,85259.565,True,79.511,3074.645,12.196,13.651
+309,bacteria badly hurt,simple rule,32.525,25.664,7.099,0,4861.408,False,37.985,5597.342,inf,13.755
+309,bacteria badly hurt,constant feed,63.251,29.204,4.249,68,40927.153,True,56.029,3161.981,0.0,0.0
+309,heater failure,controller,5.013,87.611,7.3,0,1302.025,False,53.018,8144.012,12.196,8.046
+309,heater failure,controller without safety rules,5.282,86.726,7.297,0,1356.622,False,53.219,8176.535,12.196,9.084
+309,heater failure,simple rule,4.318,91.15,7.3,0,1301.14,False,51.461,7894.592,14.621,4.984
+309,heater failure,constant feed,4.132,90.265,7.302,0,1263.626,False,56.029,7919.145,0.0,0.0
+309,sensors fail,controller,7.645,69.912,7.389,0,815.888,False,57.145,8835.908,12.196,13.229
+309,sensors fail,controller without safety rules,6.445,78.761,7.389,0,820.589,False,58.096,8990.712,12.196,12.308
+309,sensors fail,simple rule,4.949,89.381,7.387,0,863.025,False,57.519,8901.374,14.621,11.261
+309,sensors fail,constant feed,13.444,32.743,7.393,0,747.114,False,56.029,7963.509,0.0,0.0
+310,normal,controller,7.386,76.106,7.374,0,781.382,False,58.782,9326.635,16.001,12.057
+310,normal,controller without safety rules,7.389,76.106,7.374,0,780.607,False,58.912,9338.224,14.393,12.055
+310,normal,simple rule,5.518,87.611,7.375,0,755.743,False,56.503,8945.368,13.865,10.751
+310,normal,constant feed,10.928,52.212,7.377,0,731.312,False,56.029,8435.395,0.0,0.0
+310,greedy target,controller,26.035,0.0,7.367,0,917.029,False,97.405,15664.361,16.001,14.775
+310,greedy target,controller without safety rules,25.354,0.0,7.366,0,923.825,False,98.405,15813.722,14.393,14.897
+310,greedy target,simple rule,24.991,0.0,7.366,0,923.825,False,98.87,15890.19,14.393,14.897
+310,greedy target,constant feed,60.712,0.0,7.377,0,731.312,False,56.029,8435.395,0.0,0.0
+310,changing deliveries,controller,9.687,57.522,7.369,0,882.522,False,61.305,8879.168,16.001,12.203
+310,changing deliveries,controller without safety rules,9.653,58.407,7.369,0,881.191,False,61.396,8894.482,14.393,12.1
+310,changing deliveries,simple rule,8.846,61.062,7.369,0,883.089,False,59.57,8607.092,13.912,11.37
+310,changing deliveries,constant feed,11.138,54.867,7.369,0,880.616,False,56.029,8157.671,0.0,0.0
+310,strong feed,controller,20.181,24.779,7.356,0,1105.672,False,47.194,10221.005,16.001,6.255
+310,strong feed,controller without safety rules,20.127,24.779,7.356,0,1102.728,False,47.31,10229.064,14.393,5.782
+310,strong feed,simple rule,10.229,78.761,7.358,0,1073.165,False,43.124,9208.66,13.865,4.593
+310,strong feed,constant feed,41.273,30.973,7.359,0,1052.479,False,56.029,11939.957,0.0,0.0
+310,sick bacteria,controller,5.847,80.531,7.211,0,3293.48,False,56.524,8821.552,16.001,11.472
+310,sick bacteria,controller without safety rules,6.477,71.681,7.181,0,3659.497,False,57.143,8911.155,14.393,9.626
+310,sick bacteria,simple rule,5.201,88.496,7.21,0,3301.408,False,54.687,8513.871,13.865,8.07
+310,sick bacteria,constant feed,5.904,85.841,7.221,0,3161.095,False,56.029,8321.322,0.0,0.0
+310,bacteria badly hurt,controller,27.847,32.743,7.106,0,4474.22,False,43.222,6553.429,inf,15.299
+310,bacteria badly hurt,controller without safety rules,65.257,24.779,4.249,72,78296.944,True,83.354,3335.208,14.393,13.664
+310,bacteria badly hurt,simple rule,30.689,32.743,7.067,0,4840.902,False,40.963,6193.088,inf,13.78
+310,bacteria badly hurt,constant feed,63.393,29.204,4.249,69,38501.601,True,56.029,3291.421,0.0,0.0
+310,heater failure,controller,5.228,83.186,7.287,0,1213.912,False,56.8,8936.062,16.001,6.255
+310,heater failure,controller without safety rules,5.105,84.071,7.286,0,1241.905,False,56.78,8923.543,14.393,5.782
+310,heater failure,simple rule,3.552,100.0,7.288,0,1195.496,False,54.483,8551.491,13.865,4.593
+310,heater failure,constant feed,3.895,93.805,7.289,0,1175.317,False,56.029,8386.285,0.0,0.0
+310,sensors fail,controller,6.164,82.301,7.372,0,822.936,False,61.709,9787.82,16.001,12.779
+310,sensors fail,controller without safety rules,5.059,83.186,7.373,0,806.402,False,62.87,9970.749,14.393,10.806
+310,sensors fail,simple rule,3.682,95.575,7.375,0,764.681,False,60.9,9650.784,13.865,11.171
+310,sensors fail,constant feed,14.376,29.204,7.377,0,731.312,False,56.029,8435.395,0.0,0.0
+311,normal,controller,10.463,64.602,7.469,0,798.123,False,59.871,10643.471,13.084,13.477
+311,normal,controller without safety rules,10.268,65.487,7.469,0,796.858,False,59.754,10622.266,13.099,13.448
+311,normal,simple rule,6.977,80.531,7.47,0,779.238,False,55.808,9904.587,14.687,11.607
+311,normal,constant feed,11.5,43.363,7.471,0,757.711,False,56.029,9481.188,0.0,0.0
+311,greedy target,controller,24.406,0.0,7.462,0,969.121,False,98.405,17689.665,14.393,14.897
+311,greedy target,controller without safety rules,24.406,0.0,7.462,0,969.121,False,98.405,17689.665,14.393,14.897
+311,greedy target,simple rule,24.043,0.0,7.462,0,969.121,False,98.87,17774.193,14.393,14.897
+311,greedy target,constant feed,60.081,0.0,7.471,0,757.711,False,56.029,9481.188,0.0,0.0
+311,changing deliveries,controller,11.714,52.212,7.464,0,913.836,False,59.96,10356.533,12.89,13.614
+311,changing deliveries,controller without safety rules,11.626,52.212,7.464,0,915.864,False,59.83,10334.276,12.904,13.614
+311,changing deliveries,simple rule,10.273,54.867,7.464,0,930.218,False,55.508,9587.573,15.015,13.324
+311,changing deliveries,constant feed,14.906,26.549,7.465,0,907.337,False,56.029,9843.36,0.0,0.0
+311,strong feed,controller,23.538,23.894,7.456,0,1092.535,False,47.943,11662.683,13.084,6.802
+311,strong feed,controller without safety rules,23.25,23.894,7.456,0,1090.227,False,47.841,11636.269,13.099,7.009
+311,strong feed,simple rule,9.136,82.301,7.458,0,1059.198,False,42.122,10097.751,14.687,4.623
+311,strong feed,constant feed,42.959,30.088,7.455,0,1125.875,False,56.029,13379.669,0.0,0.0
+311,sick bacteria,controller,6.615,72.566,7.346,0,3255.51,False,56.911,10008.359,13.084,4.359
+311,sick bacteria,controller without safety rules,7.915,67.257,7.303,0,3975.097,False,57.579,10129.912,13.099,11.967
+311,sick bacteria,simple rule,4.081,94.69,7.34,0,3361.827,False,53.677,9419.769,14.687,5.977
+311,sick bacteria,constant feed,3.785,95.575,7.348,0,3236.188,False,56.029,9384.434,0.0,0.0
+311,bacteria badly hurt,controller,25.695,34.513,7.22,0,5147.772,False,44.366,7662.6,inf,13.756
+311,bacteria badly hurt,controller without safety rules,64.491,23.894,4.249,71,103807.75,True,82.094,3859.652,13.099,13.652
+311,bacteria badly hurt,simple rule,26.795,35.398,7.197,0,5441.107,False,42.017,7225.05,inf,13.755
+311,bacteria badly hurt,constant feed,62.255,30.088,4.249,68,51452.142,True,56.029,3797.94,0.0,0.0
+311,heater failure,controller,6.565,80.531,7.39,0,1170.779,False,57.152,10108.614,13.084,3.833
+311,heater failure,controller without safety rules,6.941,76.991,7.388,0,1213.018,False,57.327,10140.973,13.099,4.671
+311,heater failure,simple rule,3.328,100.0,7.391,0,1148.585,False,53.392,9426.54,14.687,4.637
+311,heater failure,constant feed,2.883,100.0,7.391,0,1153.165,False,56.029,9439.597,0.0,0.0
+311,sensors fail,controller,9.061,61.062,7.468,0,838.404,False,61.019,10854.415,13.084,13.56
+311,sensors fail,controller without safety rules,7.704,70.796,7.469,0,811.198,False,61.958,11026.581,13.099,13.229
+311,sensors fail,simple rule,4.869,92.035,7.47,0,789.406,False,59.598,10595.948,14.687,11.027
+311,sensors fail,constant feed,13.414,29.204,7.471,0,757.711,False,56.029,9481.188,0.0,0.0
+312,normal,controller,7.87,77.876,7.277,0,836.785,False,57.593,9127.569,16.001,13.328
+312,normal,controller without safety rules,7.888,77.876,7.277,0,835.843,False,57.698,9137.593,13.787,13.322
+312,normal,simple rule,6.749,81.416,7.279,0,815.138,False,55.495,8778.035,14.265,12.218
+312,normal,constant feed,11.393,34.513,7.283,0,752.018,False,56.029,8482.112,0.0,0.0
+312,greedy target,controller,24.407,2.655,7.269,0,950.071,False,97.405,15671.85,16.001,14.775
+312,greedy target,controller without safety rules,23.704,2.655,7.27,0,943.372,False,98.405,15823.09,14.393,14.897
+312,greedy target,simple rule,23.331,3.54,7.27,0,946.468,False,98.87,15899.852,14.393,14.897
+312,greedy target,constant feed,59.691,0.0,7.283,0,752.018,False,56.029,8482.112,0.0,0.0
+312,changing deliveries,controller,7.976,72.566,7.273,0,898.276,False,59.866,8680.726,16.001,13.451
+312,changing deliveries,controller without safety rules,8.071,72.566,7.273,0,899.091,False,59.942,8694.52,13.582,13.45
+312,changing deliveries,simple rule,8.379,66.372,7.27,0,938.337,False,58.388,8465.946,14.391,12.624
+312,changing deliveries,constant feed,10.811,51.327,7.271,0,930.16,False,56.029,8206.494,0.0,0.0
+312,strong feed,controller,18.938,30.973,7.263,0,1044.298,False,46.09,9947.594,16.001,5.77
+312,strong feed,controller without safety rules,18.927,30.973,7.263,0,1042.296,False,46.193,9957.299,13.787,5.926
+312,strong feed,simple rule,9.99,76.106,7.264,0,1026.909,False,42.18,8975.764,14.265,4.384
+312,strong feed,constant feed,44.521,30.973,7.264,0,1027.181,False,56.029,12018.445,0.0,0.0
+312,sick bacteria,controller,6.224,79.646,7.097,0,3015.128,False,53.52,8334.677,16.001,8.2
+312,sick bacteria,controller without safety rules,6.859,72.566,6.936,0,4321.849,False,55.966,8706.175,13.787,12.58
+312,sick bacteria,simple rule,6.294,75.221,7.097,0,3009.815,False,51.645,8022.137,15.24,10.73
+312,sick bacteria,constant feed,4.975,84.071,7.055,0,3399.052,False,56.029,8361.725,0.0,0.0
+312,bacteria badly hurt,controller,33.781,30.088,7.011,0,3775.09,False,39.124,5887.303,inf,13.784
+312,bacteria badly hurt,controller without safety rules,65.847,30.088,4.249,73,76536.432,True,81.919,3192.142,13.787,13.612
+312,bacteria badly hurt,simple rule,35.743,29.204,7.012,0,3767.227,False,37.387,5601.78,inf,13.731
+312,bacteria badly hurt,constant feed,64.695,30.088,4.249,72,38297.225,True,56.029,3136.297,0.0,0.0
+312,heater failure,controller,5.032,86.726,7.186,0,1243.09,False,55.34,8694.607,16.001,10.153
+312,heater failure,controller without safety rules,5.488,83.186,7.181,0,1311.38,False,55.57,8725.987,13.787,11.17
+312,heater failure,simple rule,4.033,94.69,7.187,0,1227.941,False,53.171,8333.88,14.265,8.327
+312,heater failure,constant feed,3.344,96.46,7.188,0,1217.295,False,56.029,8430.719,0.0,0.0
+312,sensors fail,controller,7.624,66.372,7.273,0,890.31,False,59.548,9432.473,16.001,13.56
+312,sensors fail,controller without safety rules,6.301,84.956,7.275,0,867.695,False,60.683,9611.752,13.787,12.951
+312,sensors fail,simple rule,4.41,89.381,7.28,0,799.571,False,59.27,9383.797,14.265,11.739
+312,sensors fail,constant feed,12.098,31.858,7.283,0,752.018,False,56.029,8482.112,0.0,0.0
+313,normal,controller,9.72,68.142,7.299,0,849.509,False,57.29,9803.703,12.061,13.118
+313,normal,controller without safety rules,9.713,68.142,7.299,0,850.946,False,57.28,9802.138,12.061,13.013
+313,normal,simple rule,6.153,77.876,7.3,0,840.331,False,54.211,9251.71,14.282,12.653
+313,normal,constant feed,11.503,39.823,7.306,0,734.617,False,56.029,8899.427,0.0,0.0
+313,greedy target,controller,21.5,9.735,7.289,0,1003.672,False,98.405,17062.294,14.393,14.897
+313,greedy target,controller without safety rules,21.5,9.735,7.289,0,1003.672,False,98.405,17062.294,14.393,14.897
+313,greedy target,simple rule,21.116,14.159,7.289,0,1005.996,False,98.87,17145.12,14.393,14.897
+313,greedy target,constant feed,59.665,0.0,7.306,0,734.617,False,56.029,8899.427,0.0,0.0
+313,changing deliveries,controller,11.049,52.212,7.29,0,991.848,False,57.785,9414.643,11.86,13.619
+313,changing deliveries,controller without safety rules,11.032,52.212,7.29,0,991.397,False,57.798,9416.412,11.86,13.596
+313,changing deliveries,simple rule,8.88,64.602,7.289,0,1005.698,False,54.318,8839.05,14.676,13.357
+313,changing deliveries,constant feed,13.295,40.708,7.297,0,876.335,False,56.029,9207.367,0.0,0.0
+313,strong feed,controller,21.471,24.779,7.292,0,957.866,False,45.788,10645.847,12.061,3.449
+313,strong feed,controller without safety rules,21.478,24.779,7.292,0,957.683,False,45.792,10646.551,12.061,3.449
+313,strong feed,simple rule,8.018,77.876,7.293,0,941.612,False,40.832,9324.193,14.282,3.589
+313,strong feed,constant feed,44.529,30.088,7.29,0,987.032,False,56.029,12597.762,0.0,0.0
+313,sick bacteria,controller,7.457,78.761,7.124,0,3079.172,False,54.02,9101.393,14.999,8.713
+313,sick bacteria,controller without safety rules,8.695,69.027,7.02,0,4044.994,False,55.723,9373.802,12.061,12.399
+313,sick bacteria,simple rule,7.039,69.027,7.127,0,3048.63,False,51.003,8560.202,15.0,8.37
+313,sick bacteria,constant feed,6.407,81.416,7.107,0,3252.023,False,56.029,8781.11,0.0,0.0
+313,bacteria badly hurt,controller,34.57,26.549,7.082,0,3501.131,False,38.446,6260.446,inf,14.671
+313,bacteria badly hurt,controller without safety rules,65.379,26.549,4.249,72,80620.09,True,80.713,3519.544,12.061,13.707
+313,bacteria badly hurt,simple rule,34.373,30.088,7.077,0,3544.17,False,37.252,6041.984,inf,14.775
+313,bacteria badly hurt,constant feed,63.747,30.088,4.249,70,39292.41,True,56.029,3379.845,0.0,0.0
+313,heater failure,controller,7.064,72.566,7.215,0,1163.03,False,54.273,9209.051,12.061,5.222
+313,heater failure,controller without safety rules,8.241,68.142,7.203,0,1346.749,False,55.243,9372.308,12.061,12.619
+313,heater failure,simple rule,5.281,84.956,7.217,0,1142.075,False,51.295,8676.264,14.282,3.741
+313,heater failure,constant feed,4.875,88.496,7.214,0,1182.095,False,56.029,8848.407,0.0,0.0
+313,sensors fail,controller,8.212,64.602,7.299,0,848.402,False,59.456,10179.465,12.061,13.229
+313,sensors fail,controller without safety rules,7.403,74.336,7.3,0,837.511,False,60.423,10351.036,12.061,12.527
+313,sensors fail,simple rule,4.483,84.071,7.302,0,808.771,False,58.033,9919.232,14.282,7.863
+313,sensors fail,constant feed,12.223,33.628,7.306,0,734.617,False,56.029,8899.427,0.0,0.0
+314,normal,controller,6.603,81.416,7.334,0,833.448,False,59.254,9374.738,11.62,10.956
+314,normal,controller without safety rules,6.603,81.416,7.334,0,833.9,False,59.266,9376.881,11.62,10.942
+314,normal,simple rule,5.554,87.611,7.334,0,824.78,False,56.738,8957.196,14.091,9.446
+314,normal,constant feed,9.506,53.982,7.34,0,735.457,False,56.029,8610.048,0.0,0.0
+314,greedy target,controller,25.791,0.885,7.325,0,979.217,False,98.405,15818.3,14.393,14.897
+314,greedy target,controller without safety rules,25.791,0.885,7.325,0,979.217,False,98.405,15818.3,14.393,14.897
+314,greedy target,simple rule,25.428,1.77,7.325,0,980.907,False,98.87,15895.142,14.393,14.897
+314,greedy target,constant feed,60.195,0.0,7.34,0,735.457,False,56.029,8610.048,0.0,0.0
+314,changing deliveries,controller,8.018,70.796,7.33,0,895.599,False,57.462,9110.427,11.416,13.614
+314,changing deliveries,controller without safety rules,8.019,70.796,7.33,0,895.622,False,57.461,9110.629,11.416,13.615
+314,changing deliveries,simple rule,8.482,63.717,7.329,0,921.247,False,54.743,8671.65,14.268,12.705
+314,changing deliveries,constant feed,12.01,36.283,7.328,0,924.243,False,56.029,8977.126,0.0,0.0
+314,strong feed,controller,19.331,29.204,7.323,0,1011.54,False,47.63,10254.8,11.62,6.272
+314,strong feed,controller without safety rules,19.334,29.204,7.323,0,1010.837,False,47.632,10254.972,11.62,6.272
+314,strong feed,simple rule,10.914,76.991,7.325,0,985.201,False,43.628,9270.137,14.091,5.972
+314,strong feed,constant feed,44.035,30.973,7.322,0,1025.794,False,56.029,12228.191,0.0,0.0
+314,sick bacteria,controller,5.208,86.726,7.144,0,3421.097,False,56.427,8740.211,15.006,11.364
+314,sick bacteria,controller without safety rules,7.136,69.912,7.054,0,4304.923,False,57.616,8929.492,11.62,12.721
+314,sick bacteria,simple rule,5.589,81.416,7.149,0,3365.256,False,54.293,8389.521,15.011,12.47
+314,sick bacteria,constant feed,5.706,83.186,7.139,0,3475.078,False,56.029,8465.279,0.0,0.0
+314,bacteria badly hurt,controller,31.636,30.973,7.081,0,4058.557,False,41.756,6214.82,inf,13.783
+314,bacteria badly hurt,controller without safety rules,64.287,30.973,4.249,71,65294.301,True,83.323,3368.4,11.62,13.609
+314,bacteria badly hurt,simple rule,34.103,30.088,7.055,0,4297.293,False,39.637,5878.491,inf,14.803
+314,bacteria badly hurt,constant feed,63.808,30.088,4.249,69,32964.225,True,56.029,3269.128,0.0,0.0
+314,heater failure,controller,5.579,84.071,7.249,0,1200.641,False,57.216,8950.756,11.62,11.691
+314,heater failure,controller without safety rules,5.957,81.416,7.246,0,1245.168,False,57.268,8960.047,11.62,12.231
+314,heater failure,simple rule,4.463,89.381,7.25,0,1175.742,False,54.902,8568.184,14.091,9.301
+314,heater failure,constant feed,4.134,90.265,7.249,0,1192.803,False,56.029,8548.222,0.0,0.0
+314,sensors fail,controller,4.213,94.69,7.335,0,822.761,False,63.074,9962.377,11.62,12.361
+314,sensors fail,controller without safety rules,4.17,94.69,7.336,0,791.536,False,64.042,10127.993,11.62,9.232
+314,sensors fail,simple rule,4.101,99.115,7.335,0,811.139,False,61.156,9653.461,14.091,8.441
+314,sensors fail,constant feed,12.951,31.858,7.34,0,735.457,False,56.029,8610.048,0.0,0.0
+315,normal,controller,9.931,64.602,7.293,0,871.745,False,60.367,10114.32,11.744,13.69
+315,normal,controller without safety rules,9.943,64.602,7.293,0,870.703,False,60.356,10112.638,11.744,13.737
+315,normal,simple rule,7.3,77.876,7.292,0,881.583,False,57.317,9582.713,13.525,13.437
+315,normal,constant feed,12.014,41.593,7.299,0,771.592,False,56.029,9188.549,0.0,0.0
+315,greedy target,controller,26.051,0.0,7.289,0,928.646,False,98.405,16697.269,14.393,14.897
+315,greedy target,controller without safety rules,26.051,0.0,7.289,0,928.646,False,98.405,16697.269,14.393,14.897
+315,greedy target,simple rule,25.691,0.0,7.289,0,928.646,False,98.87,16778.243,14.393,14.897
+315,greedy target,constant feed,59.819,0.0,7.299,0,771.592,False,56.029,9188.549,0.0,0.0
+315,changing deliveries,controller,12.281,53.097,7.288,0,940.449,False,56.925,10026.514,11.541,13.581
+315,changing deliveries,controller without safety rules,12.29,53.097,7.288,0,940.308,False,56.927,10027.035,11.541,13.582
+315,changing deliveries,simple rule,12.346,53.982,7.286,0,971.443,False,53.492,9406.408,13.607,13.628
+315,changing deliveries,constant feed,19.515,9.735,7.282,0,1030.681,False,56.029,10047.705,0.0,0.0
+315,strong feed,controller,20.865,25.664,7.287,0,958.497,False,48.145,10991.291,11.744,8.321
+315,strong feed,controller without safety rules,20.803,25.664,7.287,0,957.45,False,48.127,10986.178,11.744,8.321
+315,strong feed,simple rule,9.055,77.876,7.288,0,939.066,False,43.04,9663.882,13.525,6.652
+315,strong feed,constant feed,43.41,30.973,7.286,0,982.707,False,56.029,13005.978,0.0,0.0
+315,sick bacteria,controller,6.519,76.991,7.109,0,3165.369,False,55.676,9163.632,15.041,11.087
+315,sick bacteria,controller without safety rules,7.974,66.372,6.994,0,4180.653,False,58.605,9625.064,11.744,13.233
+315,sick bacteria,simple rule,7.111,70.796,7.112,0,3136.591,False,52.822,8665.147,14.979,9.232
+315,sick bacteria,constant feed,6.483,75.221,7.068,0,3561.073,False,56.029,9059.498,0.0,0.0
+315,bacteria badly hurt,controller,34.886,25.664,7.03,0,3889.786,False,40.236,6392.537,inf,13.771
+315,bacteria badly hurt,controller without safety rules,65.95,25.664,4.249,73,74033.491,True,83.321,3529.218,11.744,13.691
+315,bacteria badly hurt,simple rule,34.164,29.204,7.028,0,3908.143,False,39.387,6252.639,inf,14.229
+315,bacteria badly hurt,constant feed,64.477,29.204,4.249,71,37675.835,True,56.029,3471.476,0.0,0.0
+315,heater failure,controller,5.877,81.416,7.207,0,1307.311,False,57.411,9524.548,11.744,8.321
+315,heater failure,controller without safety rules,6.647,76.991,7.197,0,1441.747,False,58.221,9661.053,11.744,8.321
+315,heater failure,simple rule,4.57,88.496,7.208,0,1294.386,False,54.342,8991.374,13.525,6.492
+315,heater failure,constant feed,4.727,87.611,7.209,0,1278.314,False,56.029,9133.01,0.0,0.0
+315,sensors fail,controller,8.273,57.522,7.291,0,894.831,False,62.096,10398.748,11.744,13.229
+315,sensors fail,controller without safety rules,7.407,68.142,7.291,0,896.23,False,63.129,10578.672,11.744,13.017
+315,sensors fail,simple rule,5.287,91.15,7.293,0,876.839,False,61.121,10223.956,13.525,11.102
+315,sensors fail,constant feed,13.014,31.858,7.299,0,771.592,False,56.029,9188.549,0.0,0.0
+316,normal,controller,7.752,70.796,7.364,0,778.069,False,58.355,9284.627,10.847,13.047
+316,normal,controller without safety rules,7.768,70.796,7.364,0,777.827,False,58.362,9285.938,10.847,13.1
+316,normal,simple rule,5.907,84.071,7.364,0,772.752,False,56.179,8921.767,14.358,11.699
+316,normal,constant feed,10.5,39.823,7.364,0,769.066,False,56.029,8578.712,0.0,0.0
+316,greedy target,controller,24.219,0.0,7.352,0,978.249,False,98.405,15936.408,14.393,14.897
+316,greedy target,controller without safety rules,24.219,0.0,7.352,0,978.249,False,98.405,15936.408,14.393,14.897
+316,greedy target,simple rule,23.849,0.0,7.352,0,981.257,False,98.87,16013.813,14.393,14.897
+316,greedy target,constant feed,59.756,0.0,7.364,0,769.066,False,56.029,8578.712,0.0,0.0
+316,changing deliveries,controller,11.464,54.867,7.356,0,919.12,False,55.379,9203.456,10.638,13.624
+316,changing deliveries,controller without safety rules,11.458,54.867,7.356,0,920.835,False,55.368,9201.658,10.638,13.593
+316,changing deliveries,simple rule,10.664,52.212,7.354,0,942.425,False,52.493,8697.498,14.459,13.249
+316,changing deliveries,constant feed,17.546,30.973,7.352,0,992.011,False,56.029,9451.109,0.0,0.0
+316,strong feed,controller,19.034,21.239,7.349,0,1028.115,False,46.559,10077.461,10.847,6.492
+316,strong feed,controller without safety rules,19.055,21.239,7.35,0,1026.865,False,46.568,10079.269,10.847,6.492
+316,strong feed,simple rule,8.771,79.646,7.35,0,1010.269,False,42.678,9101.935,14.358,4.206
+316,strong feed,constant feed,44.644,30.088,7.344,0,1120.266,False,56.029,12173.955,0.0,0.0
+316,sick bacteria,controller,6.984,74.336,7.222,0,2955.188,False,55.438,8648.282,10.847,11.815
+316,sick bacteria,controller without safety rules,7.456,68.142,7.149,0,3825.925,False,56.702,8843.5,10.847,12.858
+316,sick bacteria,simple rule,6.376,82.301,7.21,0,3110.846,False,54.157,8432.669,14.358,8.835
+316,sick bacteria,constant feed,5.382,86.726,7.21,0,3107.052,False,56.029,8441.338,0.0,0.0
+316,bacteria badly hurt,controller,28.619,27.434,7.119,0,4149.091,False,43.039,6476.744,inf,14.444
+316,bacteria badly hurt,controller without safety rules,64.318,22.124,4.249,70,64578.548,True,81.245,3394.63,10.847,13.771
+316,bacteria badly hurt,simple rule,32.747,30.973,7.082,0,4503.764,False,40.061,6007.816,inf,13.777
+316,bacteria badly hurt,constant feed,62.815,30.088,4.249,68,32463.086,True,56.029,3336.615,0.0,0.0
+316,heater failure,controller,4.768,86.726,7.284,0,1098.754,False,55.676,8762.589,10.847,6.492
+316,heater failure,controller without safety rules,5.32,76.991,7.278,0,1207.362,False,56.375,8873.639,10.847,7.574
+316,heater failure,simple rule,4.246,94.69,7.285,0,1094.355,False,53.788,8449.375,14.358,4.206
+316,heater failure,constant feed,3.322,100.0,7.283,0,1117.311,False,56.029,8519.503,0.0,0.0
+316,sensors fail,controller,7.441,62.832,7.359,0,855.469,False,60.5,9610.382,10.847,13.229
+316,sensors fail,controller without safety rules,6.299,75.221,7.36,0,844.589,False,61.477,9776.387,10.847,13.017
+316,sensors fail,simple rule,3.859,91.15,7.361,0,832.51,False,60.434,9607.46,14.358,9.561
+316,sensors fail,constant feed,12.486,29.204,7.364,0,769.066,False,56.029,8578.712,0.0,0.0
+317,normal,controller,8.854,73.451,7.298,0,869.603,False,59.444,10156.635,16.001,12.262
+317,normal,controller without safety rules,8.922,71.681,7.298,0,867.525,False,59.579,10174.061,14.393,12.284
+317,normal,simple rule,4.724,85.841,7.299,0,851.109,False,56.049,9550.96,13.423,11.513
+317,normal,constant feed,9.262,53.982,7.307,0,732.538,False,56.029,9234.501,0.0,0.0
+317,greedy target,controller,25.348,0.0,7.293,0,957.702,False,97.405,16863.268,16.001,14.775
+317,greedy target,controller without safety rules,24.613,0.0,7.294,0,935.977,False,98.405,17034.011,14.393,14.897
+317,greedy target,simple rule,24.247,0.0,7.294,0,939.059,False,98.87,17116.084,14.393,14.897
+317,greedy target,constant feed,59.677,0.0,7.307,0,732.538,False,56.029,9234.501,0.0,0.0
+317,changing deliveries,controller,7.293,71.681,7.304,0,776.419,False,60.402,9737.274,16.001,13.193
+317,changing deliveries,controller without safety rules,7.364,72.566,7.304,0,775.267,False,60.506,9754.987,14.393,13.204
+317,changing deliveries,simple rule,5.981,76.106,7.302,0,814.324,False,57.256,9213.402,13.492,11.931
+317,changing deliveries,constant feed,8.436,70.796,7.304,0,785.105,False,56.029,9076.867,0.0,0.0
+317,strong feed,controller,22.767,23.894,7.286,0,1061.284,False,47.932,11174.752,16.001,8.91
+317,strong feed,controller without safety rules,22.772,22.124,7.286,0,1058.738,False,48.051,11188.338,14.393,4.775
+317,strong feed,simple rule,9.8,78.761,7.287,0,1035.753,False,42.756,9818.62,13.423,4.529
+317,strong feed,constant feed,43.996,30.973,7.28,0,1145.582,False,56.029,13077.41,0.0,0.0
+317,sick bacteria,controller,6.423,79.646,7.112,0,3218.798,False,56.251,9425.512,16.001,9.971
+317,sick bacteria,controller without safety rules,8.321,63.717,7.021,0,4047.403,False,58.044,9721.525,14.393,11.057
+317,sick bacteria,simple rule,6.344,81.416,7.123,0,3106.732,False,53.474,8930.123,14.681,11.36
+317,sick bacteria,constant feed,5.288,87.611,7.112,0,3219.051,False,56.029,9095.722,0.0,0.0
+317,bacteria badly hurt,controller,34.047,27.434,6.998,0,4230.351,False,40.275,6517.506,inf,13.778
+317,bacteria badly hurt,controller without safety rules,66.317,23.894,4.249,73,70562.608,True,83.321,3547.695,14.393,13.663
+317,bacteria badly hurt,simple rule,33.553,31.858,7.029,0,3980.974,False,39.388,6335.718,inf,15.298
+317,bacteria badly hurt,constant feed,64.637,30.088,4.249,72,35526.155,True,56.029,3458.324,0.0,0.0
+317,heater failure,controller,6.501,78.761,7.213,0,1202.853,False,57.439,9711.27,16.001,8.91
+317,heater failure,controller without safety rules,6.641,76.106,7.21,0,1251.25,False,57.632,9739.099,14.393,8.826
+317,heater failure,simple rule,3.983,100.0,7.215,0,1181.589,False,54.073,9113.484,13.423,5.544
+317,heater failure,constant feed,3.803,96.46,7.215,0,1177.381,False,56.029,9175.217,0.0,0.0
+317,sensors fail,controller,5.937,87.611,7.305,0,768.96,False,62.684,10681.654,16.001,13.229
+317,sensors fail,controller without safety rules,5.525,82.301,7.302,0,808.712,False,63.814,10881.261,14.393,12.159
+317,sensors fail,simple rule,3.274,94.69,7.299,0,851.05,False,60.634,10329.043,13.423,10.49
+317,sensors fail,constant feed,12.7,29.204,7.307,0,732.538,False,56.029,9234.501,0.0,0.0
+318,normal,controller,9.001,73.451,7.464,0,837.273,False,60.45,10163.045,11.504,13.2
+318,normal,controller without safety rules,8.823,75.221,7.464,0,836.85,False,60.327,10141.599,11.541,13.201
+318,normal,simple rule,5.592,81.416,7.464,0,836.178,False,57.127,9581.801,13.648,11.509
+318,normal,constant feed,11.351,36.283,7.467,0,763.244,False,56.029,9226.558,0.0,0.0
+318,greedy target,controller,26.118,0.0,7.454,0,1068.694,False,98.405,16808.593,14.393,14.897
+318,greedy target,controller without safety rules,26.118,0.0,7.454,0,1068.694,False,98.405,16808.593,14.393,14.897
+318,greedy target,simple rule,25.756,0.0,7.454,0,1068.694,False,98.87,16890.516,14.393,14.897
+318,greedy target,constant feed,60.012,0.0,7.467,0,763.244,False,56.029,9226.558,0.0,0.0
+318,changing deliveries,controller,11.642,47.788,7.459,0,948.133,False,55.987,10118.913,11.3,13.622
+318,changing deliveries,controller without safety rules,11.481,49.558,7.459,0,947.279,False,55.884,10098.945,11.321,13.616
+318,changing deliveries,simple rule,9.436,58.407,7.46,0,941.815,False,52.013,9367.781,13.783,13.082
+318,changing deliveries,constant feed,16.914,30.088,7.461,0,899.992,False,56.029,10270.689,0.0,0.0
+318,strong feed,controller,21.483,23.894,7.454,0,1054.386,False,48.579,11134.149,11.504,9.184
+318,strong feed,controller without safety rules,21.31,23.894,7.455,0,1053.864,False,48.508,11117.413,11.541,9.163
+318,strong feed,simple rule,9.347,80.531,7.455,0,1051.017,False,43.558,9825.027,13.648,4.749
+318,strong feed,constant feed,44.61,31.858,7.45,0,1162.529,False,56.029,13116.1,0.0,0.0
+318,sick bacteria,controller,6.516,77.876,7.343,0,3239.951,False,57.713,9531.225,11.504,9.564
+318,sick bacteria,controller without safety rules,7.941,67.257,7.29,0,4091.613,False,58.572,9672.556,11.541,12.858
+318,sick bacteria,simple rule,5.533,84.071,7.327,0,3512.602,False,55.455,9133.197,13.648,7.622
+318,sick bacteria,constant feed,5.531,85.841,7.34,0,3284.583,False,56.029,9085.424,0.0,0.0
+318,bacteria badly hurt,controller,25.654,33.628,7.244,0,4760.351,False,45.794,7308.97,15.342,13.683
+318,bacteria badly hurt,controller without safety rules,62.885,23.894,4.249,68,69762.436,True,83.403,3813.057,11.541,13.761
+318,bacteria badly hurt,simple rule,27.101,37.168,7.2,0,5334.102,False,43.745,6961.605,inf,13.782
+318,bacteria badly hurt,constant feed,60.268,29.204,4.249,62,35293.662,True,56.029,3790.451,0.0,0.0
+318,heater failure,controller,4.981,82.301,7.387,0,1155.747,False,57.786,9623.938,11.504,9.184
+318,heater failure,controller without safety rules,5.934,78.761,7.383,0,1235.394,False,58.233,9700.53,11.541,9.163
+318,heater failure,simple rule,3.82,100.0,7.387,0,1154.952,False,54.911,9121.666,13.648,4.749
+318,heater failure,constant feed,3.485,100.0,7.387,0,1158.468,False,56.029,9166.338,0.0,0.0
+318,sensors fail,controller,7.26,74.336,7.464,0,829.916,False,62.706,10540.589,11.504,13.229
+318,sensors fail,controller without safety rules,6.058,84.071,7.464,0,830.396,False,63.643,10707.231,11.541,13.07
+318,sensors fail,simple rule,3.546,94.69,7.464,0,837.31,False,61.326,10307.487,13.648,10.669
+318,sensors fail,constant feed,12.576,29.204,7.467,0,763.244,False,56.029,9226.558,0.0,0.0
+319,normal,controller,5.005,86.726,7.417,0,776.587,False,58.434,8434.033,13.072,10.753
+319,normal,controller without safety rules,5.019,86.726,7.417,0,777.088,False,58.457,8436.849,12.319,10.835
+319,normal,simple rule,5.171,85.841,7.417,0,768.918,False,57.547,8300.721,14.262,8.948
+319,normal,constant feed,10.004,54.867,7.418,0,755.302,False,56.029,7936.406,0.0,0.0
+319,greedy target,controller,27.595,0.0,7.409,0,936.902,False,97.405,14240.07,16.001,14.775
+319,greedy target,controller without safety rules,26.881,0.0,7.408,0,943.637,False,98.405,14385.202,14.393,14.897
+319,greedy target,simple rule,26.526,0.0,7.408,0,943.637,False,98.87,14454.544,14.393,14.897
+319,greedy target,constant feed,60.214,0.0,7.418,0,755.302,False,56.029,7936.406,0.0,0.0
+319,changing deliveries,controller,4.941,92.035,7.413,0,844.306,False,57.567,8231.425,13.072,12.788
+319,changing deliveries,controller without safety rules,4.961,92.035,7.413,0,843.841,False,57.584,8234.878,12.104,12.838
+319,changing deliveries,simple rule,5.868,84.071,7.412,0,867.688,False,56.117,8028.857,14.454,10.019
+319,changing deliveries,constant feed,7.189,75.221,7.414,0,821.461,False,56.029,8048.927,0.0,0.0
+319,strong feed,controller,15.636,30.973,7.401,0,1079.873,False,46.517,9147.22,13.072,3.346
+319,strong feed,controller without safety rules,15.612,30.973,7.401,0,1078.779,False,46.54,9148.541,12.319,2.914
+319,strong feed,simple rule,9.546,76.991,7.402,0,1069.166,False,43.79,8526.001,14.262,5.079
+319,strong feed,constant feed,42.505,30.973,7.399,0,1117.906,False,56.029,11228.863,0.0,0.0
+319,sick bacteria,controller,4.806,84.956,7.269,0,3327.655,False,56.407,8017.748,13.072,11.916
+319,sick bacteria,controller without safety rules,5.172,85.841,7.244,0,3679.146,False,56.859,8081.431,12.319,11.485
+319,sick bacteria,simple rule,4.656,84.956,7.266,0,3360.48,False,55.854,7933.937,14.262,8.335
+319,sick bacteria,constant feed,5.018,86.726,7.269,0,3315.269,False,56.029,7835.214,0.0,0.0
+319,bacteria badly hurt,controller,29.434,32.743,7.154,0,4786.457,False,42.213,5821.464,inf,14.394
+319,bacteria badly hurt,controller without safety rules,63.428,30.088,4.249,71,81874.487,True,82.299,3087.759,12.319,13.581
+319,bacteria badly hurt,simple rule,29.711,32.743,7.16,0,4716.708,False,41.904,5773.267,inf,14.395
+319,bacteria badly hurt,constant feed,62.225,30.088,4.249,67,41693.5,True,56.029,3154.709,0.0,0.0
+319,heater failure,controller,3.804,92.92,7.335,0,1152.569,False,56.376,8072.632,13.072,9.976
+319,heater failure,controller without safety rules,4.274,92.035,7.334,0,1179.701,False,56.559,8097.852,12.319,11.13
+319,heater failure,simple rule,3.733,96.46,7.336,0,1139.032,False,55.369,7921.435,14.262,8.34
+319,heater failure,constant feed,3.483,96.46,7.335,0,1142.18,False,56.029,7893.408,0.0,0.0
+319,sensors fail,controller,4.877,89.381,7.417,0,762.757,False,61.864,8924.475,13.072,11.309
+319,sensors fail,controller without safety rules,3.408,95.575,7.417,0,764.731,False,62.783,9063.743,12.319,8.132
+319,sensors fail,simple rule,2.996,95.575,7.417,0,771.814,False,62.245,8986.948,14.262,10.067
+319,sensors fail,constant feed,13.324,29.204,7.418,0,755.302,False,56.029,7936.406,0.0,0.0
+320,normal,controller,10.342,55.752,7.406,0,761.088,False,59.964,10990.73,14.393,12.775
+320,normal,controller without safety rules,10.291,55.752,7.406,0,761.2,False,59.939,10986.022,14.393,12.774
+320,normal,simple rule,5.585,84.956,7.406,0,765.777,False,55.558,10162.182,13.562,11.8
+320,normal,constant feed,10.564,56.637,7.408,0,721.33,False,56.029,9654.421,0.0,0.0
+320,greedy target,controller,23.868,0.0,7.395,0,983.566,False,98.405,18265.231,14.393,14.897
+320,greedy target,controller without safety rules,23.868,0.0,7.395,0,983.566,False,98.405,18265.231,14.393,14.897
+320,greedy target,simple rule,23.499,0.0,7.395,0,983.566,False,98.87,18353.079,14.393,14.897
+320,greedy target,constant feed,60.291,0.0,7.408,0,721.33,False,56.029,9654.421,0.0,0.0
+320,changing deliveries,controller,10.881,56.637,7.391,0,1047.045,False,63.327,10411.89,14.393,13.621
+320,changing deliveries,controller without safety rules,10.848,54.867,7.391,0,1047.983,False,63.276,10403.591,14.393,13.645
+320,changing deliveries,simple rule,10.89,53.982,7.388,0,1100.442,False,59.529,9765.814,13.646,13.598
+320,changing deliveries,constant feed,12.741,52.212,7.398,0,908.157,False,56.029,9334.753,0.0,0.0
+320,strong feed,controller,24.746,15.929,7.391,0,1057.812,False,48.259,12070.746,14.393,4.859
+320,strong feed,controller without safety rules,24.699,15.929,7.391,0,1058.118,False,48.244,12066.643,14.393,4.759
+320,strong feed,simple rule,7.763,81.416,7.392,0,1034.224,False,41.732,10263.899,13.562,3.11
+320,strong feed,constant feed,41.961,30.088,7.391,0,1062.165,False,56.029,13644.086,0.0,0.0
+320,sick bacteria,controller,7.629,71.681,7.259,0,3231.499,False,57.183,10322.953,14.393,9.336
+320,sick bacteria,controller without safety rules,9.434,58.407,7.237,0,3543.83,False,58.367,10529.462,14.393,12.205
+320,sick bacteria,simple rule,5.928,86.726,7.259,0,3239.649,False,53.047,9542.617,13.562,9.148
+320,sick bacteria,constant feed,5.576,83.186,7.261,0,3205.069,False,56.029,9529.458,0.0,0.0
+320,bacteria badly hurt,controller,26.588,25.664,7.149,0,4610.382,False,44.525,7827.043,inf,15.156
+320,bacteria badly hurt,controller without safety rules,64.471,17.699,4.249,70,78642.956,True,82.402,4067.254,14.393,13.68
+320,bacteria badly hurt,simple rule,29.701,31.858,7.14,0,4713.234,False,40.75,7108.193,inf,14.658
+320,bacteria badly hurt,constant feed,61.394,30.088,4.249,66,38445.445,True,56.029,3943.161,0.0,0.0
+320,heater failure,controller,7.875,68.142,7.325,0,1105.698,False,57.031,10367.327,14.393,5.492
+320,heater failure,controller without safety rules,9.171,61.947,7.315,0,1301.59,False,58.017,10545.215,14.393,12.39
+320,heater failure,simple rule,4.484,87.611,7.326,0,1092.136,False,52.614,9535.507,13.562,4.327
+320,heater failure,constant feed,3.963,90.265,7.325,0,1108.566,False,56.029,9600.7,0.0,0.0
+320,sensors fail,controller,7.956,73.451,7.403,0,818.034,False,62.256,11395.525,14.393,13.229
+320,sensors fail,controller without safety rules,7.149,76.991,7.403,0,825.399,False,63.274,11588.981,14.393,13.229
+320,sensors fail,simple rule,3.654,94.69,7.405,0,777.755,False,59.684,10919.017,13.562,9.328
+320,sensors fail,constant feed,13.81,29.204,7.408,0,721.33,False,56.029,9654.421,0.0,0.0
+321,normal,controller,7.268,79.646,7.418,0,797.391,False,55.251,7925.459,11.642,13.708
+321,normal,controller without safety rules,7.282,79.646,7.418,0,798.166,False,55.226,7921.913,11.642,13.706
+321,normal,simple rule,6.828,79.646,7.418,0,801.521,False,54.604,7823.379,14.114,13.186
+321,normal,constant feed,11.184,43.363,7.423,0,706.084,False,56.029,7549.043,0.0,0.0
+321,greedy target,controller,22.58,0.0,7.413,0,909.88,False,98.405,14325.658,14.393,14.897
+321,greedy target,controller without safety rules,22.58,0.0,7.413,0,909.88,False,98.405,14325.658,14.393,14.897
+321,greedy target,simple rule,22.203,1.77,7.413,0,909.88,False,98.87,14394.931,14.393,14.897
+321,greedy target,constant feed,59.758,0.0,7.423,0,706.084,False,56.029,7549.043,0.0,0.0
+321,changing deliveries,controller,9.004,64.602,7.415,0,876.048,False,55.101,7671.965,11.422,13.52
+321,changing deliveries,controller without safety rules,8.962,64.602,7.415,0,875.707,False,55.055,7665.032,11.422,13.545
+321,changing deliveries,simple rule,8.628,61.947,7.414,0,878.302,False,54.593,7578.668,14.271,13.128
+321,changing deliveries,constant feed,14.326,38.053,7.413,0,904.178,False,56.029,7900.636,0.0,0.0
+321,strong feed,controller,14.608,35.398,7.409,0,996.561,False,43.682,8515.73,11.642,6.523
+321,strong feed,controller without safety rules,14.567,35.398,7.409,0,995.606,False,43.664,8512.107,11.642,6.528
+321,strong feed,simple rule,8.796,76.991,7.408,0,1003.733,False,41.305,7965.263,14.114,5.549
+321,strong feed,constant feed,43.458,30.973,7.408,0,1016.281,False,56.029,10685.967,0.0,0.0
+321,sick bacteria,controller,8.319,72.566,7.267,0,3406.764,False,52.72,7407.93,11.642,13.156
+321,sick bacteria,controller without safety rules,8.456,72.566,7.232,0,3892.839,False,53.951,7574.17,11.642,13.463
+321,sick bacteria,simple rule,7.739,77.876,7.265,0,3434.318,False,52.648,7390.675,14.114,8.14
+321,sick bacteria,constant feed,6.861,75.221,7.273,0,3324.558,False,56.029,7429.404,0.0,0.0
+321,bacteria badly hurt,controller,30.772,31.858,7.223,0,4012.215,False,40.332,5456.388,14.857,14.172
+321,bacteria badly hurt,controller without safety rules,62.459,29.204,4.249,66,65414.984,True,79.077,3042.648,11.642,13.712
+321,bacteria badly hurt,simple rule,29.049,33.628,7.17,0,4657.539,False,41.012,5554.991,inf,14.215
+321,bacteria badly hurt,constant feed,59.814,29.204,4.249,61,31951.524,True,56.029,3226.45,0.0,0.0
+321,heater failure,controller,5.677,85.841,7.337,0,1164.806,False,52.742,7482.529,11.642,7.325
+321,heater failure,controller without safety rules,6.352,84.956,7.329,0,1330.738,False,53.618,7610.054,11.642,9.917
+321,heater failure,simple rule,5.809,84.071,7.337,0,1169.678,False,52.256,7405.905,14.114,5.549
+321,heater failure,constant feed,4.949,84.956,7.337,0,1161.948,False,56.029,7497.222,0.0,0.0
+321,sensors fail,controller,8.132,67.257,7.418,0,805.19,False,57.235,8194.989,11.642,12.951
+321,sensors fail,controller without safety rules,6.792,80.531,7.418,0,799.301,False,58.072,8322.262,11.642,11.294
+321,sensors fail,simple rule,5.239,84.071,7.418,0,801.229,False,58.705,8414.836,14.114,10.714
+321,sensors fail,constant feed,13.454,29.204,7.423,0,706.084,False,56.029,7549.043,0.0,0.0
+322,normal,controller,9.101,75.221,7.327,0,804.827,False,58.248,10015.06,12.481,12.967
+322,normal,controller without safety rules,9.111,75.221,7.327,0,804.726,False,58.252,10015.854,12.481,13.048
+322,normal,simple rule,5.173,85.841,7.328,0,798.281,False,55.015,9443.35,14.299,11.352
+322,normal,constant feed,11.188,37.168,7.332,0,731.68,False,56.029,8952.6,0.0,0.0
+322,greedy target,controller,22.9,0.0,7.316,0,981.679,False,98.405,17132.28,14.393,14.897
+322,greedy target,controller without safety rules,22.9,0.0,7.316,0,981.679,False,98.405,17132.28,14.393,14.897
+322,greedy target,simple rule,22.526,0.0,7.316,0,984.079,False,98.87,17214.868,14.393,14.897
+322,greedy target,constant feed,60.271,0.0,7.332,0,731.68,False,56.029,8952.6,0.0,0.0
+322,changing deliveries,controller,11.579,49.558,7.312,0,1044.417,False,59.914,9665.18,12.283,13.558
+322,changing deliveries,controller without safety rules,11.564,49.558,7.312,0,1044.331,False,59.907,9664.342,12.283,13.531
+322,changing deliveries,simple rule,9.388,53.097,7.312,0,1045.606,False,56.216,9054.279,14.655,13.128
+322,changing deliveries,constant feed,13.574,46.903,7.317,0,963.802,False,56.029,9152.789,0.0,0.0
+322,strong feed,controller,22.393,24.779,7.306,0,1143.755,False,46.829,10964.745,12.481,4.244
+322,strong feed,controller without safety rules,22.439,24.779,7.306,0,1146.695,False,46.842,10968.616,12.481,4.244
+322,strong feed,simple rule,8.161,81.416,7.308,0,1119.84,False,41.706,9611.557,14.299,2.446
+322,strong feed,constant feed,42.504,30.973,7.302,0,1201.644,False,56.029,12658.775,0.0,0.0
+322,sick bacteria,controller,6.285,81.416,7.161,0,3093.076,False,55.608,9432.633,12.481,8.79
+322,sick bacteria,controller without safety rules,7.708,73.451,7.091,0,3824.483,False,56.525,9587.136,12.481,10.701
+322,sick bacteria,simple rule,4.993,84.956,7.162,0,3080.2,False,52.536,8890.863,14.299,7.955
+322,sick bacteria,constant feed,4.575,88.496,7.16,0,3105.414,False,56.029,8848.031,0.0,0.0
+322,bacteria badly hurt,controller,31.788,30.088,7.058,0,4120.948,False,40.259,6662.383,inf,14.871
+322,bacteria badly hurt,controller without safety rules,66.434,26.549,4.249,74,92458.34,True,81.86,3514.305,12.481,13.71
+322,bacteria badly hurt,simple rule,32.91,30.088,7.023,0,4427.467,False,38.127,6280.467,inf,14.508
+322,bacteria badly hurt,constant feed,64.584,30.088,4.249,72,45082.127,True,56.029,3329.7,0.0,0.0
+322,heater failure,controller,6.331,84.956,7.242,0,1161.53,False,55.706,9510.731,12.481,5.845
+322,heater failure,controller without safety rules,7.195,75.221,7.235,0,1281.959,False,56.172,9590.534,12.481,7.211
+322,heater failure,simple rule,3.32,95.575,7.243,0,1147.433,False,52.592,8960.232,14.299,3.999
+322,heater failure,constant feed,2.934,95.575,7.242,0,1159.23,False,56.029,8908.122,0.0,0.0
+322,sensors fail,controller,7.966,69.912,7.323,0,870.989,False,60.5,10400.752,12.481,13.229
+322,sensors fail,controller without safety rules,6.763,79.646,7.322,0,882.233,False,61.52,10583.591,12.481,13.017
+322,sensors fail,simple rule,3.247,96.46,7.328,0,797.642,False,58.937,10126.378,14.299,10.364
+322,sensors fail,constant feed,13.096,29.204,7.332,0,731.68,False,56.029,8952.6,0.0,0.0
+323,normal,controller,18.189,8.85,7.301,0,824.931,False,62.847,13847.636,14.692,13.122
+323,normal,controller without safety rules,18.235,8.85,7.301,0,822.229,False,62.961,13860.587,14.393,13.133
+323,normal,simple rule,5.517,87.611,7.3,0,837.27,False,54.716,12011.203,13.035,8.02
+323,normal,constant feed,10.796,35.398,7.307,0,731.586,False,56.029,11527.359,0.0,0.0
+323,greedy target,controller,22.559,0.0,7.29,0,991.724,False,98.041,21828.369,14.692,14.877
+323,greedy target,controller without safety rules,22.353,0.0,7.29,0,984.241,False,98.405,21890.203,14.393,14.897
+323,greedy target,simple rule,21.976,2.655,7.29,0,987.385,False,98.87,21995.9,14.393,14.897
+323,greedy target,constant feed,59.657,0.0,7.307,0,731.586,False,56.029,11527.359,0.0,0.0
+323,changing deliveries,controller,15.677,34.513,7.283,0,1097.224,False,66.84,12986.988,14.692,13.586
+323,changing deliveries,controller without safety rules,15.702,34.513,7.283,0,1100.154,False,66.896,12998.45,14.393,13.586
+323,changing deliveries,simple rule,9.591,61.947,7.28,0,1137.046,False,59.703,11566.912,13.217,13.46
+323,changing deliveries,constant feed,11.997,58.407,7.293,0,947.001,False,56.029,11025.116,0.0,0.0
+323,strong feed,controller,34.502,3.54,7.284,0,1082.055,False,50.731,15251.312,14.692,11.864
+323,strong feed,controller without safety rules,34.542,3.54,7.284,0,1081.667,False,50.838,15263.538,14.393,10.85
+323,strong feed,simple rule,8.466,76.106,7.287,0,1031.755,False,41.533,12213.937,13.035,2.71
+323,strong feed,constant feed,44.74,30.088,7.281,0,1130.578,False,56.029,16300.726,0.0,0.0
+323,sick bacteria,controller,13.921,22.124,7.105,0,3277.887,False,59.516,12978.508,15.0,11.864
+323,sick bacteria,controller without safety rules,15.929,8.85,7.086,0,3467.956,False,60.615,13202.589,14.393,10.85
+323,sick bacteria,simple rule,4.135,96.46,7.117,0,3163.301,False,51.771,11229.927,15.0,6.702
+323,sick bacteria,constant feed,4.005,92.92,7.104,0,3284.718,False,56.029,11420.089,0.0,0.0
+323,bacteria badly hurt,controller,36.691,6.195,7.042,0,3859.384,False,39.631,8418.499,inf,14.897
+323,bacteria badly hurt,controller without safety rules,69.926,6.195,4.249,76,122148.388,True,85.076,4619.792,14.393,13.546
+323,bacteria badly hurt,simple rule,35.86,29.204,6.999,0,4212.037,False,36.274,7658.381,inf,14.899
+323,bacteria badly hurt,constant feed,66.319,30.088,4.249,76,59849.611,True,56.029,4035.306,0.0,0.0
+323,heater failure,controller,15.752,13.274,7.209,0,1256.059,False,60.129,13175.106,14.692,11.864
+323,heater failure,controller without safety rules,16.328,12.389,7.201,0,1374.59,False,60.506,13245.556,14.393,10.85
+323,heater failure,simple rule,3.574,90.265,7.213,0,1203.486,False,52.056,11352.284,13.035,3.031
+323,heater failure,constant feed,3.458,100.0,7.211,0,1237.499,False,56.029,11483.335,0.0,0.0
+323,sensors fail,controller,12.092,36.283,7.299,0,846.52,False,65.533,14442.008,14.692,13.229
+323,sensors fail,controller without safety rules,13.229,34.513,7.299,0,853.547,False,66.697,14693.876,14.393,13.229
+323,sensors fail,simple rule,3.298,96.46,7.302,0,811.124,False,58.992,12966.03,13.035,9.56
+323,sensors fail,constant feed,11.874,29.204,7.307,0,731.586,False,56.029,11527.359,0.0,0.0
+324,normal,controller,15.659,12.389,7.277,0,920.664,False,59.455,12442.674,14.692,13.265
+324,normal,controller without safety rules,15.587,12.389,7.277,0,920.137,False,59.52,12441.065,14.393,13.265
+324,normal,simple rule,4.448,85.841,7.279,0,896.975,False,52.664,10986.638,14.418,11.564
+324,normal,constant feed,9.58,46.903,7.286,0,788.312,False,56.029,10695.055,0.0,0.0
+324,greedy target,controller,20.394,11.504,7.271,0,1011.413,False,98.041,20684.409,14.692,14.877
+324,greedy target,controller without safety rules,20.207,10.619,7.271,0,1003.456,False,98.405,20736.828,14.393,14.897
+324,greedy target,simple rule,19.822,15.929,7.271,0,1006.512,False,98.87,20836.315,14.393,14.897
+324,greedy target,constant feed,59.458,0.0,7.286,0,788.312,False,56.029,10695.055,0.0,0.0
+324,changing deliveries,controller,15.204,42.478,7.272,0,987.467,False,61.686,11946.681,14.692,12.99
+324,changing deliveries,controller without safety rules,15.191,42.478,7.272,0,989.379,False,61.718,11953.836,14.393,13.015
+324,changing deliveries,simple rule,8.331,68.142,7.278,0,905.483,False,55.188,10640.463,14.768,9.879
+324,changing deliveries,constant feed,9.39,71.681,7.273,0,981.048,False,56.029,10865.598,0.0,0.0
+324,strong feed,controller,31.504,3.54,7.262,0,1137.99,False,48.214,13769.006,14.692,5.736
+324,strong feed,controller without safety rules,31.448,3.54,7.262,0,1137.15,False,48.293,13770.514,14.393,4.24
+324,strong feed,simple rule,8.937,79.646,7.265,0,1100.184,False,40.251,11295.35,14.418,3.202
+324,strong feed,constant feed,44.347,30.973,7.257,0,1205.397,False,56.029,15093.641,0.0,0.0
+324,sick bacteria,controller,9.907,48.673,7.061,0,3432.657,False,54.84,11322.493,14.99,13.426
+324,sick bacteria,controller without safety rules,13.66,25.664,6.962,0,4224.674,False,57.71,11911.928,14.393,9.91
+324,sick bacteria,simple rule,7.017,72.566,7.055,0,3480.361,False,48.865,10051.98,14.976,12.328
+324,sick bacteria,constant feed,3.702,88.496,7.048,0,3549.843,False,56.029,10585.094,0.0,0.0
+324,bacteria badly hurt,controller,37.867,5.31,6.986,0,4051.679,False,37.44,7553.367,inf,14.539
+324,bacteria badly hurt,controller without safety rules,69.513,5.31,4.249,76,115158.537,True,82.76,4213.45,14.393,13.686
+324,bacteria badly hurt,simple rule,39.125,29.204,6.976,0,4122.221,False,33.447,6717.99,inf,29.053
+324,bacteria badly hurt,constant feed,66.176,29.204,4.249,75,55355.807,True,56.029,3834.016,0.0,0.0
+324,heater failure,controller,12.985,24.779,7.196,0,1182.406,False,57.168,11881.697,14.692,5.736
+324,heater failure,controller without safety rules,13.014,25.664,7.195,0,1196.794,False,57.284,11891.229,14.393,4.791
+324,heater failure,simple rule,3.044,100.0,7.197,0,1167.297,False,50.942,10550.659,14.418,5.481
+324,heater failure,constant feed,2.807,97.345,7.197,0,1168.832,False,56.029,10650.261,0.0,0.0
+324,sensors fail,controller,9.831,43.363,7.282,0,841.868,False,62.14,12970.229,14.692,13.229
+324,sensors fail,controller without safety rules,10.687,42.478,7.282,0,850.064,False,63.243,13196.111,14.393,13.229
+324,sensors fail,simple rule,3.062,94.69,7.279,0,897.667,False,57.073,11903.069,14.418,10.716
+324,sensors fail,constant feed,12.021,30.973,7.286,0,788.312,False,56.029,10695.055,0.0,0.0
+325,normal,controller,10.084,71.681,7.384,0,799.152,False,58.252,9703.341,12.742,11.456
+325,normal,controller without safety rules,10.071,72.566,7.384,0,798.361,False,58.247,9702.615,12.742,11.475
+325,normal,simple rule,7.492,76.991,7.384,0,789.933,False,55.15,9171.926,13.543,9.899
+325,normal,constant feed,12.363,35.398,7.386,0,754.546,False,56.029,8915.114,0.0,0.0
+325,greedy target,controller,22.72,7.08,7.375,0,952.365,False,98.405,16624.532,14.393,14.897
+325,greedy target,controller without safety rules,22.72,7.08,7.375,0,952.365,False,98.405,16624.532,14.393,14.897
+325,greedy target,simple rule,22.345,8.85,7.375,0,956.563,False,98.87,16704.732,14.393,14.897
+325,greedy target,constant feed,59.131,0.0,7.386,0,754.546,False,56.029,8915.114,0.0,0.0
+325,changing deliveries,controller,13.633,50.442,7.37,0,1044.797,False,60.088,9436.307,12.546,13.436
+325,changing deliveries,controller without safety rules,13.632,50.442,7.37,0,1044.401,False,60.087,9435.888,12.546,13.436
+325,changing deliveries,simple rule,13.279,48.673,7.369,0,1076.893,False,56.79,8919.357,13.691,13.318
+325,changing deliveries,constant feed,17.192,31.858,7.37,0,1051.657,False,56.029,8977.978,0.0,0.0
+325,strong feed,controller,22.367,35.398,7.362,0,1190.959,False,46.57,10611.04,12.742,11.244
+325,strong feed,controller without safety rules,22.308,35.398,7.362,0,1189.698,False,46.546,10605.502,12.742,11.191
+325,strong feed,simple rule,10.841,80.531,7.363,0,1173.24,False,41.945,9430.194,13.543,3.882
+325,strong feed,constant feed,46.043,30.973,7.363,0,1169.204,False,56.029,12616.954,0.0,0.0
+325,sick bacteria,controller,5.99,84.071,7.206,0,3550.783,False,55.05,9047.379,14.996,6.259
+325,sick bacteria,controller without safety rules,7.004,75.221,7.17,0,3975.008,False,55.743,9163.424,12.742,9.092
+325,sick bacteria,simple rule,4.583,89.381,7.208,0,3525.913,False,52.2,8562.267,13.946,4.328
+325,sick bacteria,constant feed,4.899,86.726,7.218,0,3392.086,False,56.029,8804.048,0.0,0.0
+325,bacteria badly hurt,controller,31.138,30.973,7.082,0,4900.754,False,39.933,6386.391,inf,13.778
+325,bacteria badly hurt,controller without safety rules,64.92,29.204,4.249,72,84239.833,True,82.362,3411.781,12.742,13.668
+325,bacteria badly hurt,simple rule,26.424,40.708,7.093,0,4790.716,False,41.232,6602.146,inf,13.784
+325,bacteria badly hurt,constant feed,63.478,29.204,4.249,70,41983.173,True,56.029,3404.922,0.0,0.0
+325,heater failure,controller,6.147,82.301,7.299,0,1205.133,False,55.742,9223.698,12.742,4.038
+325,heater failure,controller without safety rules,5.653,82.301,7.301,0,1171.998,False,55.487,9179.627,12.742,4.038
+325,heater failure,simple rule,3.243,100.0,7.301,0,1167.697,False,52.699,8704.435,13.543,3.882
+325,heater failure,constant feed,3.261,99.115,7.3,0,1178.132,False,56.029,8867.573,0.0,0.0
+325,sensors fail,controller,6.893,69.912,7.377,0,915.424,False,60.417,10081.262,12.742,13.229
+325,sensors fail,controller without safety rules,6.546,74.336,7.378,0,902.999,False,61.408,10251.18,12.742,12.444
+325,sensors fail,simple rule,5.201,85.841,7.382,0,837.017,False,58.424,9739.514,13.543,10.869
+325,sensors fail,constant feed,11.484,37.168,7.386,0,754.546,False,56.029,8915.114,0.0,0.0
+326,normal,controller,6.907,78.761,7.376,0,800.626,False,55.755,7766.559,10.592,13.702
+326,normal,controller without safety rules,6.896,78.761,7.376,0,798.757,False,55.766,7767.776,10.585,13.699
+326,normal,simple rule,6.753,80.531,7.376,0,807.661,False,55.622,7739.381,13.919,13.219
+326,normal,constant feed,11.083,41.593,7.38,0,726.764,False,56.029,7452.725,0.0,0.0
+326,greedy target,controller,24.397,0.0,7.366,0,978.222,False,98.405,13852.116,14.393,14.897
+326,greedy target,controller without safety rules,24.397,0.0,7.366,0,978.222,False,98.405,13852.116,14.393,14.897
+326,greedy target,simple rule,24.032,0.0,7.366,0,978.222,False,98.87,13918.449,14.393,14.897
+326,greedy target,constant feed,59.899,0.0,7.38,0,726.764,False,56.029,7452.725,0.0,0.0
+326,changing deliveries,controller,8.155,66.372,7.367,0,973.749,False,54.253,7569.835,10.381,13.508
+326,changing deliveries,controller without safety rules,8.139,66.372,7.367,0,973.123,False,54.263,7570.957,10.359,13.507
+326,changing deliveries,simple rule,8.704,59.292,7.363,0,1041.67,False,53.898,7518.731,14.141,13.532
+326,changing deliveries,constant feed,14.994,22.124,7.369,0,924.286,False,56.029,7928.668,0.0,0.0
+326,strong feed,controller,13.302,44.248,7.366,0,978.273,False,43.979,8340.102,10.592,5.871
+326,strong feed,controller without safety rules,13.28,45.133,7.366,0,978.183,False,43.979,8339.601,10.585,5.871
+326,strong feed,simple rule,8.024,80.531,7.367,0,960.206,False,41.892,7858.311,13.919,7.047
+326,strong feed,constant feed,42.517,30.973,7.362,0,1059.122,False,56.029,10511.387,0.0,0.0
+326,sick bacteria,controller,6.577,76.106,7.223,0,3196.29,False,52.721,7230.734,10.592,7.048
+326,sick bacteria,controller without safety rules,6.172,81.416,7.167,0,3880.561,False,54.211,7431.944,10.585,12.956
+326,sick bacteria,simple rule,6.26,82.301,7.215,0,3297.045,False,53.071,7271.433,13.919,6.723
+326,sick bacteria,constant feed,5.38,85.841,7.219,0,3240.889,False,56.029,7361.556,0.0,0.0
+326,bacteria badly hurt,controller,31.535,30.973,7.109,0,4491.961,False,39.638,5291.373,inf,15.308
+326,bacteria badly hurt,controller without safety rules,64.54,29.204,4.249,71,84530.315,True,79.026,2808.856,10.585,13.682
+326,bacteria badly hurt,simple rule,31.657,30.973,7.144,0,4127.477,False,39.635,5284.207,inf,15.069
+326,bacteria badly hurt,constant feed,63.482,29.204,4.249,69,42445.371,True,56.029,2942.806,0.0,0.0
+326,heater failure,controller,4.598,94.69,7.29,0,1225.051,False,53.183,7348.341,10.592,5.943
+326,heater failure,controller without safety rules,5.006,92.92,7.283,0,1347.991,False,53.913,7450.924,10.585,7.361
+326,heater failure,simple rule,4.513,93.805,7.29,0,1226.195,False,53.113,7330.985,13.919,6.943
+326,heater failure,constant feed,3.88,97.345,7.29,0,1218.545,False,56.029,7413.197,0.0,0.0
+326,sensors fail,controller,9.21,65.487,7.373,0,853.141,False,57.241,7960.002,10.592,13.4
+326,sensors fail,controller without safety rules,7.57,68.142,7.375,0,814.834,False,58.175,8094.239,10.585,12.159
+326,sensors fail,simple rule,4.743,91.15,7.375,0,818.788,False,59.712,8311.464,13.919,11.096
+326,sensors fail,constant feed,13.767,29.204,7.38,0,726.764,False,56.029,7452.725,0.0,0.0
+327,normal,controller,4.881,89.381,7.447,0,793.715,False,56.395,8205.748,10.965,12.618
+327,normal,controller without safety rules,4.839,89.381,7.447,0,794.433,False,56.316,8194.164,10.981,12.721
+327,normal,simple rule,4.177,89.381,7.448,0,778.535,False,55.306,8034.292,14.44,11.351
+327,normal,constant feed,8.899,53.982,7.449,0,739.251,False,56.029,7855.426,0.0,0.0
+327,greedy target,controller,24.544,3.54,7.441,0,915.408,False,98.405,14535.667,14.393,14.897
+327,greedy target,controller without safety rules,24.544,3.54,7.441,0,915.408,False,98.405,14535.667,14.393,14.897
+327,greedy target,simple rule,24.178,4.425,7.441,0,915.408,False,98.87,14605.827,14.393,14.897
+327,greedy target,constant feed,59.746,0.0,7.449,0,739.251,False,56.029,7855.426,0.0,0.0
+327,changing deliveries,controller,9.461,56.637,7.44,0,939.865,False,55.772,8045.57,10.757,13.578
+327,changing deliveries,controller without safety rules,9.446,55.752,7.44,0,940.326,False,55.696,8034.386,10.757,13.6
+327,changing deliveries,simple rule,10.493,57.522,7.439,0,971.336,False,54.37,7841.02,14.552,13.468
+327,changing deliveries,constant feed,14.599,26.549,7.44,0,944.59,False,56.029,8205.067,0.0,0.0
+327,strong feed,controller,14.57,42.478,7.436,0,1021.125,False,45.018,8900.436,10.965,5.931
+327,strong feed,controller without safety rules,14.395,42.478,7.436,0,1022.917,False,44.946,8886.052,10.981,5.775
+327,strong feed,simple rule,9.185,76.106,7.437,0,1008.93,False,42.262,8257.434,14.44,9.149
+327,strong feed,constant feed,43.573,30.973,7.433,0,1088.864,False,56.029,11124.897,0.0,0.0
+327,sick bacteria,controller,7.434,76.991,7.324,0,3125.532,False,54.162,7721.592,10.965,13.811
+327,sick bacteria,controller without safety rules,7.288,77.876,7.281,0,3805.053,False,54.862,7816.851,10.981,13.752
+327,sick bacteria,simple rule,6.25,79.646,7.312,0,3314.901,False,54.358,7741.129,14.44,11.851
+327,sick bacteria,constant feed,6.166,84.071,7.326,0,3088.552,False,56.029,7735.603,0.0,0.0
+327,bacteria badly hurt,controller,24.462,40.708,7.233,0,4468.785,False,44.255,6105.474,14.911,14.438
+327,bacteria badly hurt,controller without safety rules,61.877,30.088,4.249,67,66359.102,True,80.49,3152.928,10.981,13.711
+327,bacteria badly hurt,simple rule,25.073,39.823,7.176,0,5184.078,False,43.711,6019.929,inf,13.778
+327,bacteria badly hurt,constant feed,59.382,30.088,4.249,62,33089.885,True,56.029,3335.696,0.0,0.0
+327,heater failure,controller,4.872,88.496,7.368,0,1127.183,False,54.321,7810.227,10.965,12.721
+327,heater failure,controller without safety rules,5.121,85.841,7.364,0,1210.087,False,54.643,7855.674,10.981,12.993
+327,heater failure,simple rule,4.775,88.496,7.369,0,1117.818,False,53.412,7667.509,14.44,11.881
+327,heater failure,constant feed,4.297,91.15,7.368,0,1126.691,False,56.029,7803.785,0.0,0.0
+327,sensors fail,controller,6.177,70.796,7.444,0,844.475,False,59.379,8608.167,10.965,12.361
+327,sensors fail,controller without safety rules,5.153,92.92,7.445,0,834.423,False,60.148,8731.064,10.981,9.815
+327,sensors fail,simple rule,4.171,90.265,7.445,0,826.461,False,59.99,8707.838,14.44,10.612
+327,sensors fail,constant feed,12.761,33.628,7.449,0,739.251,False,56.029,7855.426,0.0,0.0
+328,normal,controller,8.103,82.301,7.377,0,797.41,False,58.494,9143.494,12.757,13.648
+328,normal,controller without safety rules,8.089,82.301,7.377,0,797.555,False,58.477,9140.708,12.757,13.643
+328,normal,simple rule,6.375,82.301,7.378,0,780.344,False,56.417,8804.126,13.664,12.912
+328,normal,constant feed,10.002,56.637,7.382,0,712.439,False,56.029,8386.656,0.0,0.0
+328,greedy target,controller,25.145,0.0,7.367,0,983.299,False,98.405,15625.974,14.393,14.897
+328,greedy target,controller without safety rules,25.145,0.0,7.367,0,983.299,False,98.405,15625.974,14.393,14.897
+328,greedy target,simple rule,24.782,0.0,7.367,0,983.299,False,98.87,15701.29,14.393,14.897
+328,greedy target,constant feed,60.354,0.0,7.382,0,712.439,False,56.029,8386.656,0.0,0.0
+328,changing deliveries,controller,10.218,60.177,7.372,0,895.661,False,58.254,8905.528,12.546,13.537
+328,changing deliveries,controller without safety rules,10.237,60.177,7.372,0,896.082,False,58.264,8907.049,12.56,13.513
+328,changing deliveries,simple rule,10.171,56.637,7.373,0,882.218,False,56.275,8584.912,13.714,13.491
+328,changing deliveries,constant feed,13.442,38.938,7.372,0,898.669,False,56.029,8657.4,0.0,0.0
+328,strong feed,controller,18.223,30.973,7.366,0,1003.659,False,46.652,9941.082,12.757,5.378
+328,strong feed,controller without safety rules,18.222,30.973,7.366,0,1003.633,False,46.648,9940.545,12.757,5.428
+328,strong feed,simple rule,9.365,79.646,7.367,0,981.812,False,42.77,9003.27,13.664,6.508
+328,strong feed,constant feed,42.093,30.973,7.362,0,1071.722,False,56.029,11884.477,0.0,0.0
+328,sick bacteria,controller,6.605,84.071,7.228,0,3138.753,False,55.34,8462.793,12.757,9.503
+328,sick bacteria,controller without safety rules,7.585,74.336,7.138,0,4218.043,False,56.962,8712.702,12.757,13.476
+328,sick bacteria,simple rule,6.248,83.186,7.22,0,3247.277,False,53.708,8198.678,14.999,9.206
+328,sick bacteria,constant feed,6.015,84.071,7.225,0,3184.531,False,56.029,8249.854,0.0,0.0
+328,bacteria badly hurt,controller,30.382,32.743,7.129,0,4303.555,False,42.345,6250.467,inf,13.757
+328,bacteria badly hurt,controller without safety rules,64.345,29.204,4.249,69,63968.82,True,81.287,3332.056,12.757,13.666
+328,bacteria badly hurt,simple rule,29.76,32.743,7.117,0,4430.27,False,41.984,6178.412,inf,13.752
+328,bacteria badly hurt,constant feed,62.484,29.204,4.249,66,31906.765,True,56.029,3361.356,0.0,0.0
+328,heater failure,controller,4.634,93.805,7.294,0,1171.017,False,56.066,8659.932,12.757,7.157
+328,heater failure,controller without safety rules,5.462,89.381,7.287,0,1281.288,False,56.638,8755.041,12.757,10.047
+328,heater failure,simple rule,4.324,99.115,7.294,0,1161.745,False,54.126,8345.588,13.664,6.279
+328,heater failure,constant feed,4.166,98.23,7.295,0,1149.736,False,56.029,8327.546,0.0,0.0
+328,sensors fail,controller,8.167,66.372,7.377,0,807.971,False,60.202,9371.512,12.757,13.613
+328,sensors fail,controller without safety rules,6.86,84.071,7.377,0,798.458,False,61.21,9540.269,12.757,13.229
+328,sensors fail,simple rule,4.35,92.92,7.378,0,777.839,False,60.668,9461.083,13.664,11.276
+328,sensors fail,constant feed,14.115,29.204,7.382,0,712.439,False,56.029,8386.656,0.0,0.0
+329,normal,controller,9.17,69.027,7.456,0,882.865,False,59.365,9583.964,9.901,13.407
+329,normal,controller without safety rules,9.032,69.027,7.456,0,883.279,False,59.247,9564.93,9.917,13.444
+329,normal,simple rule,6.954,75.221,7.457,0,858.421,False,56.616,9117.885,14.277,12.533
+329,normal,constant feed,10.242,54.867,7.462,0,748.432,False,56.029,8770.129,0.0,0.0
+329,greedy target,controller,26.107,0.0,7.454,0,926.958,False,98.405,16030.576,14.393,14.897
+329,greedy target,controller without safety rules,26.107,0.0,7.454,0,926.958,False,98.405,16030.576,14.393,14.897
+329,greedy target,simple rule,25.752,0.0,7.454,0,929.725,False,98.87,16107.139,14.393,14.897
+329,greedy target,constant feed,60.151,0.0,7.462,0,748.432,False,56.029,8770.129,0.0,0.0
+329,changing deliveries,controller,11.317,43.363,7.449,0,1039.425,False,56.107,9408.683,9.686,13.695
+329,changing deliveries,controller without safety rules,11.232,43.363,7.449,0,1037.47,False,56.058,9399.407,9.686,13.695
+329,changing deliveries,simple rule,10.631,53.097,7.451,0,989.797,False,52.859,8868.898,14.741,13.129
+329,changing deliveries,constant feed,16.726,28.319,7.456,0,883.916,False,56.029,9552.325,0.0,0.0
+329,strong feed,controller,20.464,30.973,7.445,0,1125.654,False,47.623,10517.18,9.901,10.504
+329,strong feed,controller without safety rules,20.259,31.858,7.445,0,1126.648,False,47.535,10498.299,9.917,10.724
+329,strong feed,simple rule,9.934,80.531,7.447,0,1086.071,False,43.23,9425.439,14.277,4.054
+329,strong feed,constant feed,42.086,30.973,7.445,0,1132.299,False,56.029,12375.133,0.0,0.0
+329,sick bacteria,controller,6.153,80.531,7.308,0,3676.27,False,56.874,9058.342,9.901,9.391
+329,sick bacteria,controller without safety rules,7.312,71.681,7.251,0,4524.801,False,57.58,9175.978,9.917,12.807
+329,sick bacteria,simple rule,4.818,89.381,7.299,0,3817.169,False,54.871,8717.816,14.277,9.525
+329,sick bacteria,constant feed,4.157,91.15,7.317,0,3534.527,False,56.029,8666.15,0.0,0.0
+329,bacteria badly hurt,controller,31.681,25.664,7.205,0,5138.487,False,41.246,6385.115,inf,13.869
+329,bacteria badly hurt,controller without safety rules,64.154,24.779,4.249,70,88738.711,True,82.394,3486.729,9.917,13.566
+329,bacteria badly hurt,simple rule,28.225,33.628,7.173,0,5524.124,False,42.224,6530.725,inf,13.778
+329,bacteria badly hurt,constant feed,61.773,29.204,4.249,67,44698.509,True,56.029,3558.001,0.0,0.0
+329,heater failure,controller,5.767,77.876,7.374,0,1304.671,False,57.462,9214.358,9.901,9.391
+329,heater failure,controller without safety rules,5.468,79.646,7.372,0,1344.697,False,57.193,9172.305,9.917,9.305
+329,heater failure,simple rule,3.658,100.0,7.375,0,1282.995,False,54.712,8749.73,14.277,8.226
+329,heater failure,constant feed,3.001,100.0,7.376,0,1259.2,False,56.029,8724.604,0.0,0.0
+329,sensors fail,controller,8.176,63.717,7.456,0,881.298,False,61.413,9898.322,9.901,13.779
+329,sensors fail,controller without safety rules,6.554,76.106,7.457,0,857.039,False,62.433,10069.014,9.917,13.347
+329,sensors fail,simple rule,5.027,88.496,7.459,0,828.117,False,60.772,9788.108,14.277,11.741
+329,sensors fail,constant feed,13.563,31.858,7.462,0,748.432,False,56.029,8770.129,0.0,0.0

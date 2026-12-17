@@ -1,0 +1,14 @@
+{
+  "name": "biogas-mqtt-broker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local MQTT broker for the simulated plant sensors",
+  "main": "broker.js",
+  "scripts": {
+    "start": "node broker.js"
+  },
+  "dependencies": {
+    "aedes": "2.1.0"
+  },
+  "type": "module"
+}

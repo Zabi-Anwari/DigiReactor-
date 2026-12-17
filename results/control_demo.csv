@@ -1,0 +1,10 @@
+situation,safety,confidence,feed_change_pct,tonnes_day,gas_m3_day,gas_low,gas_high,methane_m3_day,target_m3_day,target_met,reason
+"healthy, keep feeding",normal,normal,0,39.0,3844.1,3045.4,4560.3,2170.1,,,
+"healthy, 5 % more gas wanted",normal,normal,10,42.9,4047.3,3206.4,4801.4,2284.8,4036.3,True,
+"healthy, 5 % less gas needed",normal,normal,-9,35.5,3661.2,2900.5,4343.4,2066.8,3651.9,True,
+"pH 6.8, more gas wanted",hold,normal,0,39.0,3618.7,2866.8,4293.0,2042.8,4036.3,False,pH 6.80 is below the normal 7.0
+"acids rising, pH still fine",reduce,normal,-15,33.2,3511.7,2782.0,4166.0,1982.4,4036.3,False,acid/alkalinity 0.55 is above 0.5
+very acid digester,stop,normal,-100,0.0,1344.4,1065.0,1594.9,758.9,4036.3,False,acid/alkalinity 0.75 is above 0.6; acids 5200 mg/L are above 4000; pH 6.90 is below the normal 7.0
+cold digester (31 C),hold,normal,0,39.0,3409.1,2700.8,4044.3,1924.5,3844.1,False,temperature 31.0 C is outside 33-40 C
+pH sensor broken,hold,low,0,39.0,3845.9,3046.8,4562.4,2171.1,4036.3,False,ph reading 14.0 is impossible and was ignored; no recent reading for pH
+acids not measured,hold,low,0,39.0,3844.1,3045.4,4560.3,2170.1,4036.3,False,no recent reading for acid/alkalinity

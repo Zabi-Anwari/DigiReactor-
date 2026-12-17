@@ -1,0 +1,24 @@
+{
+  "target": "next calendar day R1 biogas (L/24 h)",
+  "method": "gas_only",
+  "estimator": "standardized ridge regression",
+  "sklearn_version": "1.8.0",
+  "selection": "lowest pooled MAE of the regressions on May and June common evaluation dates",
+  "alpha": 100.0,
+  "training_rows": 148,
+  "first_training_target": "2023-02-21",
+  "last_training_target": "2023-07-30",
+  "source_table_sha256": "c946f8e75e99476dee202801496fbc1078647029e1098f267e8e70ce765db106",
+  "formula": "max(0, intercept + sum(raw_feature * coefficient))",
+  "intercept": 18.952440778499096,
+  "coefficients": {
+    "gas_l_lag1": 0.18644692593054668,
+    "gas_l_lag2": 0.11985061136620054,
+    "gas_l_lag3": 0.08209565617885904,
+    "gas_l_lag7": 0.08307200717117919,
+    "gas_change_l_1d": 0.1297827470591854,
+    "gas_mean_l_3d": 0.1564098638099812,
+    "gas_mean_l_7d": 0.11451574508625163,
+    "gas_sd_l_7d": -0.0059651140099157805
+  }
+}

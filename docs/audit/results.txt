@@ -1,0 +1,234 @@
+Printed results of the programs in this folder, 14 December 2026, 16 simulated digesters (numbers 0 to 15)
+
+================ stuck_sensors.py
+Dead digesters of 16
+bacteria slowed                                   at once                over 30 days               
+controller                                    simple rule with the model  simple rule with the model
+case                                                                                                
+all sensors true                                        0              0            0              0
+acids stuck, rules of today                            16             16           16             16
+acids stuck, stop below pH 6.5                         10             14           11             13
+acids stuck, stop below pH 6.8                          0              0            0              1
+acids stuck, stop below pH 7.0                          0              0            0              0
+both stuck, rules of today                             16             16           16             16
+both stuck, gas check                                   0              0            2              1
+both stuck, sample every 2 days                         0              0            0              0
+both stuck, sample every 3 days                         0              0            0              0
+both stuck, sample every 7 days                         2              2            0              0
+both stuck, gas check and sample every 7 days           0              0            0              0
+
+Gas of the 120 days, share of the start
+bacteria slowed                                   at once                over 30 days               
+controller                                    simple rule with the model  simple rule with the model
+case                                                                                                
+all sensors true                                     0.73           0.75         0.80           0.82
+acids stuck, rules of today                          0.39           0.40         0.60           0.61
+acids stuck, stop below pH 6.5                       0.63           0.60         0.72           0.73
+acids stuck, stop below pH 6.8                       0.84           0.88         0.87           0.90
+acids stuck, stop below pH 7.0                       0.80           0.83         0.86           0.90
+both stuck, rules of today                           0.39           0.40         0.60           0.61
+both stuck, gas check                                0.73           0.75         0.78           0.80
+both stuck, sample every 2 days                      0.73           0.75         0.80           0.82
+both stuck, sample every 3 days                      0.73           0.75         0.80           0.82
+both stuck, sample every 7 days                      0.71           0.73         0.80           0.82
+both stuck, gas check and sample every 7 days        0.73           0.75         0.80           0.82
+913 s
+
+================ link_lost.py
+16 digesters
+                                    dead  gas while lost  gas of the living, last 2 weeks
+digester      days lost wait share                                                       
+bacteria sick 30        1    1.00     16            0.27                              NaN
+                             0.75      6            0.42                             0.90
+                             0.50      0            0.37                             0.92
+                             0.25      0            0.22                             0.51
+                             0.00      0            0.07                             0.15
+                        3    1.00     16            0.27                              NaN
+                             0.75      6            0.44                             0.90
+                             0.50      0            0.40                             0.92
+                             0.25      0            0.27                             0.51
+                             0.00      0            0.13                             0.17
+              7         1    1.00      1            0.50                             0.89
+                             0.75      0            0.47                             0.89
+                             0.50      0            0.42                             0.86
+                             0.25      0            0.35                             0.78
+                             0.00      0            0.26                             0.60
+healthy       30        1    1.00      0            1.00                             0.90
+                             0.75      0            0.76                             0.90
+                             0.50      0            0.52                             0.91
+                             0.25      0            0.29                             0.51
+                             0.00      0            0.08                             0.15
+                        3    1.00      0            1.00                             0.90
+                             0.75      0            0.77                             0.90
+                             0.50      0            0.55                             0.91
+                             0.25      0            0.34                             0.51
+                             0.00      0            0.14                             0.17
+              7         1    1.00      0            1.00                             0.90
+                             0.75      0            0.83                             0.90
+                             0.50      0            0.66                             0.90
+                             0.25      0            0.49                             0.88
+                             0.00      0            0.32                             0.62
+309 s
+
+================ fixed_limits.py
+16 healthy digesters, 120 days
+                   gas, share of start  gas, last 2 weeks  normal days  hold days  reduce days  stop days
+normal acid ratio                                                                                        
+0.10                              1.04               0.90       120.00       0.00         0.00        0.0
+0.20                              1.04               0.90       120.00       0.00         0.00        0.0
+0.28                              1.04               0.90       112.88       7.12         0.00        0.0
+0.35                              0.88               0.86         0.38     119.62         0.00        0.0
+0.45                              0.88               0.86         0.00     120.00         0.00        0.0
+0.55                              0.22               0.03         0.00      41.62        78.38        0.0
+0.65                              0.08               0.00         0.00       0.00       117.00        3.0
+
+================ overload.py
+16 digesters, usual feed 56 t a day, 60 days
+                      kg digestible solids per m3 and day  lowest pH  dead
+times the usual feed                                                      
+1                                                    2.50       7.29     0
+2                                                    5.01       7.26     0
+3                                                    7.51       7.21     0
+4                                                   10.02       7.15     0
+5                                                   12.52       7.04     0
+6                                                   15.03       4.25     1
+8                                                   20.03       4.25    12
+10                                                  25.04       4.25    16
+
+================ model_life.py first-year ageing plan
+
+Error in % by days of own data
+                               1      7      14     28
+75 days, equation alone      19.9   16.9   23.4   32.3
+75 days, regression alone    48.4   84.4   72.2  104.3
+75 days, hybrid              50.4   37.2   27.0   79.0
+90 days, equation alone      20.6   16.8   24.0   33.2
+90 days, regression alone    50.4   63.7   85.5   99.9
+90 days, hybrid              37.6   35.8   35.7   42.9
+120 days, equation alone     18.6   14.4   19.3   26.7
+120 days, regression alone   25.8   50.2   55.3   61.5
+120 days, hybrid             23.0   32.3   35.8   37.7
+150 days, equation alone     20.8   17.7   23.7   32.9
+150 days, regression alone   27.6   58.7   63.5   69.9
+150 days, hybrid             26.3   23.1   36.8   53.4
+180 days, equation alone     17.8   14.7   19.5   24.7
+180 days, regression alone   20.0   35.3   40.3   55.6
+180 days, hybrid             19.8   15.6   20.5   26.2
+240 days, equation alone     18.2   14.5   18.8   24.1
+240 days, regression alone   18.5   22.1   27.6   49.9
+240 days, hybrid             18.2   14.6   18.3   23.6
+300 days, equation alone     17.7   13.8   16.9   19.4
+300 days, regression alone   16.3   18.9   22.0   32.1
+300 days, hybrid             18.4   13.8   18.1   17.5
+365 days, equation alone     16.7   11.6   13.9   16.7
+365 days, regression alone   15.5   15.4   19.7   21.7
+365 days, hybrid             16.5   11.9   14.0   15.6
+all days, equation alone     17.0   11.9   15.1   18.2
+all days, regression alone   15.8   13.8   15.7   21.4
+all days, hybrid             16.1   11.7   16.5   15.9
+stays the same               20.1   26.5   38.8   48.5
+test days                   514.0  512.0  505.0  491.0
+
+Hybrid: error in % by how often it is trained again
+                                           1      7      14     28
+never                                    18.7   16.9   22.9   20.6
+every 60 days                            16.1   11.7   16.5   15.9
+every 30 days                            15.8   12.7   15.8   15.9
+every 7 days                             15.0   11.5   14.0   15.1
+stays the same                           20.1   26.5   38.8   48.5
+never, more than a year later            19.8   20.0   26.9   26.0
+every 60 days, more than a year later    14.6   10.1   12.3   11.5
+every 30 days, more than a year later    14.2   10.6   12.5   11.6
+every 7 days, more than a year later     13.9   10.6   12.3   11.4
+stays the same, more than a year later   17.5   20.3   22.7   28.9
+test days                               514.0  512.0  505.0  491.0
+
+Feed plan not followed, error in %
+                                                1     7     14    28
+plan followed exactly                         15.2  10.5  12.3  11.7
+every day 20% off at random                   16.2  11.1  12.5  11.9
+every day 50% off at random                   19.7  13.7  14.5  14.0
+plan is always -20% against the feed          16.8  16.9  19.7  17.5
+plan is always -10% against the feed          15.8  13.2  15.1  13.5
+plan is always +10% against the feed          15.1   9.5  11.4  11.6
+plan is always +20% against the feed          15.3  10.9  13.2  15.4
+only the average of the coming days is known  15.2  10.9  13.9  14.2
+no plan                                       16.3  20.0  21.2  26.8
+stays the same                                17.5  20.3  22.9  29.0
+115 s
+
+================ real_plants.py
+Hainan: calls of the gas check a year, equation fitted on all earlier days
+       2 days  3 days  5 days
+limit                        
+0.6       3.0     3.0     1.6
+0.7       6.6     4.5     3.1
+0.8      12.6     9.0     7.0
+
+Hainan: the same at a limit of 0.7, equation fitted on the last days only
+              2 days  3 days
+days of data                
+75               8.2     6.8
+90               8.2     6.1
+120              8.2     3.8
+180              6.6     4.5
+365              7.4     3.8
+
+Muscatine: days with a very low pH, the plant never failed
+Dig1: below 6.5 on 1 of 1093 days (0.3 a year), below 6.8 on 11 of 1093 days (3.7 a year), below 7.0 on 63 of 1093 days (21.0 a year)
+Dig2: below 6.5 on 1 of 1094 days (0.3 a year), below 6.8 on 11 of 1094 days (3.7 a year), below 7.0 on 86 of 1094 days (28.7 a year)
+
+================ fake_messages.py
+False acid values during a real stop alarm (acid ratio 0.70)
+  before           stop    plant time 2016-04-05T23:00:00  acid/alkalinity 0.70 is above 0.6
+  1 false value(s) stop    plant time 2016-04-05T23:00:00  acid/alkalinity 0.70 is above 0.6
+  2 false value(s) hold    plant time 2016-04-05T23:00:00  acid/alkalinity 0.40 is above 0.3
+  3 false value(s) normal  plant time 2016-04-05T23:00:00  
+
+One false heartbeat 31 days ahead
+  before           normal  plant time 2016-04-05T23:00:00  
+  after it         hold    plant time 2016-05-06T23:00:00  no recent reading for temperature and pH and acid/alkalinity
+  3 good days more hold    plant time 2016-05-06T23:00:00  no recent reading for temperature and pH and acid/alkalinity
+
+The gateway goes silent: this stays on the screen for ever
+   normal  plant time 2016-04-05T23:00:00   | age of the pH value: 0.0 hours
+
+Healthy plant, acid samples at 10 o'clock: level at the end of each of 28 days
+  sample every 1 day(s): 0 days on hold, 28 normal
+  sample every 2 day(s): 0 days on hold, 28 normal
+  sample every 3 day(s): 9 days on hold, 19 normal
+  sample every 7 day(s): 20 days on hold, 8 normal
+
+Time with a time zone, as the model service reads it
+  2016-04-01T05:00:00         2016-04-01 05:00:00
+  2016-04-01T05:00:00Z        2016-04-01 05:00:00
+  2016-04-01T05:00:00+08:00   2016-04-01 05:00:00
+
+A gas meter that sends every minute, 6 m3 each time, 8,640 m3 a day
+  in the database: 144 m3
+
+A feed order without any name
+  usual 56 t a day, ordered 186 t, dated 2016: {'id': 'x', 'accepted': True}
+  usual 56 t a day, ordered 0 t, dated 1999: {'id': 'x', 'accepted': True}
+
+================ lost_order.mjs
+One hour without an answer from the plant: 1 stop order sent
+
+================ service_cost.py
+Start of the model service
+  with    PyTorch: 8.7 s, 347 MB of memory
+  without PyTorch: 4.5 s, 184 MB of memory
+Reading the newest value of every sensor, asked once a second
+  10 sensors every hour, 1 year: 22 ms
+  10 sensors every minute, 1 month: 100 ms
+  10 sensors every minute, 1 year: 1,247 ms
+
+================ known_holes.py
+150 packages checked
+  PyPI anyio 4.12.1: 1 moderate, 1 critical
+  PyPI certifi 2026.1.4: 1 critical
+  PyPI idna 3.11: 1 moderate
+  PyPI pillow 12.1.0: 37 high, 20 moderate, 5 critical
+  PyPI setuptools 80.10.1: 1 moderate, 1 low
+  PyPI starlette 1.0.0: 2 high, 2 moderate, 1 low
+  PyPI torch 2.11.0: 1 low
