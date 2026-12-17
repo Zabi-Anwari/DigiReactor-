@@ -3,6 +3,6 @@ __pycache__/
 backend/.env
 data/live/
 docs/images/
-docs/advisor_brifing.md
+docs/advisor_briefing.md
 docs/dataset_search.md
-docs/industustrial_plan.md
+docs/industrial_plan.md
